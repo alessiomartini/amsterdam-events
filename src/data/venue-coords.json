@@ -305,6 +305,10 @@
   },
   "Huis Vrederiks": null,
   "Huize Lydia": null,
+  "IJver": {
+    "lat": 52.4013744,
+    "lon": 4.8951228
+  },
   "Infokafee Bollox": null,
   "Institute for Advanced Study (IAS), University of Amsterdam": null,
   "Institute of Physics, University of Amsterdam": null,
@@ -522,6 +526,7 @@
   "Sociëteit De Kring": null,
   "Sociëteit Ramses Shaffy Huis": null,
   "Spare Key": null,
+  "SpareKey": null,
   "Splendor": {
     "lat": 52.3698193,
     "lon": 4.9030343
