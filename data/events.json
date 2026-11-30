@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T20:14:46.603Z",
-  "count": 498,
+  "generatedAt": "2026-11-30T07:26:29.225Z",
+  "count": 388,
   "events": [
     {
       "title": "Welcome at AMAZE by ID&T: Immersive Audiovisuele Experience",
@@ -22,7 +22,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Pink Dance's dance",
@@ -47,7 +47,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Exhibition: the ESSENCE",
@@ -70,7 +70,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.4019462,
       "lon": 4.8938542
     },
@@ -95,7 +95,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3598431,
       "lon": 4.8850395
     },
@@ -120,7 +120,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3533479,
       "lon": 4.9063152
     },
@@ -145,7 +145,7 @@
         "park-square",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Lunchconcerten in de Westerkerk",
@@ -170,7 +170,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3745473,
       "lon": 4.8839863
     },
@@ -197,7 +197,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.372005,
       "lon": 4.9149527
     },
@@ -221,7 +221,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Raad van de Raaf (6+)",
@@ -244,7 +244,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.362688,
       "lon": 4.9224397
     },
@@ -268,7 +268,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.4019462,
       "lon": 4.8938542
     },
@@ -286,7 +286,7 @@
         "park-square",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "melkweg-expo",
@@ -302,7 +302,7 @@
         "free-entry",
         "free-museum"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "rijksmuseum-gardens",
@@ -317,7 +317,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "lunchtime-concerts",
@@ -332,7 +332,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "vondelpark-open-air-theater",
@@ -348,7 +348,7 @@
         "park-square",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "civic-guards-gallery",
@@ -364,7 +364,7 @@
         "free-entry",
         "free-museum"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "yoga-class-in-the-park",
@@ -380,7 +380,7 @@
         "park-square",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "nemo-s-panorama-terrace",
@@ -395,7 +395,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "begijnhof",
@@ -410,7 +410,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "cross-the-ij-river-by-ferry",
@@ -425,7 +425,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "free-tour-of-amsterdam",
@@ -440,7 +440,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "free-organ-concert",
@@ -455,7 +455,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "friday-night-skate",
@@ -470,7 +470,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "amsterdam-city-archives",
@@ -485,7 +485,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "free-guided-diamond-tour",
@@ -500,7 +500,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "choral-evensong",
@@ -515,7 +515,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "free-jazz-session",
@@ -532,7 +532,7 @@
         "free-museum",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "botanic-garden-zuidas",
@@ -547,7 +547,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "musical-treat-during-lunch-break",
@@ -562,7 +562,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "andy-warhol-the-textiles",
@@ -581,7 +581,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "wish-me-well",
@@ -600,7 +600,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "fragments",
@@ -619,7 +619,7 @@
       "categories": [
         "clubbing-electronic"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3716809,
       "lon": 4.8866696
     },
@@ -640,7 +640,7 @@
       "categories": [
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "echoes-of-speed",
@@ -659,7 +659,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.369659,
       "lon": 4.87083
     },
@@ -679,7 +679,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3904885,
       "lon": 4.8737264
     },
@@ -700,7 +700,7 @@
       "categories": [
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.36456,
       "lon": 4.8923905
     },
@@ -721,7 +721,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3672993,
       "lon": 4.8905683
     },
@@ -741,7 +741,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "world-press-photo-exhibition-2026",
@@ -760,7 +760,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3644876,
       "lon": 4.9075933
     },
@@ -781,7 +781,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "kho-liang-ie-mid-century-modernist",
@@ -800,7 +800,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3579003,
       "lon": 4.8798598
     },
@@ -821,7 +821,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3676412,
       "lon": 4.8848369
     },
@@ -842,7 +842,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3598431,
       "lon": 4.8850395
     },
@@ -863,7 +863,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.360094,
       "lon": 4.882086
     },
@@ -884,7 +884,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3688053,
       "lon": 4.8930549
     },
@@ -905,7 +905,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3587165,
       "lon": 4.8819619
     },
@@ -925,7 +925,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3587165,
       "lon": 4.8819619
     },
@@ -946,7 +946,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3587165,
       "lon": 4.8819619
     },
@@ -966,7 +966,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "vondelpark-open-air-theater",
@@ -983,7 +983,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "electric-tram-museum-amsterdam",
@@ -1000,7 +1000,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "ajax-amsterdam-football-club",
@@ -1017,7 +1017,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "sinterklaasavond",
@@ -1034,7 +1034,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "the-music-of-harry-potter-by-mystery-ensemble",
@@ -1051,7 +1051,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "new-year-s-eve",
@@ -1068,7 +1068,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Der fliegende Holländer",
@@ -1082,7 +1082,7 @@
       "categories": [
         "opera-ballet"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3674313,
       "lon": 4.9012206
     },
@@ -1098,7 +1098,7 @@
       "categories": [
         "opera-ballet"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3674313,
       "lon": 4.9012206
     },
@@ -1114,7 +1114,7 @@
       "categories": [
         "opera-ballet"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3674313,
       "lon": 4.9012206
     },
@@ -1130,7 +1130,7 @@
       "categories": [
         "opera-ballet"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3674313,
       "lon": 4.9012206
     },
@@ -1146,7 +1146,7 @@
       "categories": [
         "opera-ballet"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3674313,
       "lon": 4.9012206
     },
@@ -1162,7 +1162,7 @@
       "categories": [
         "opera-ballet"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3674313,
       "lon": 4.9012206
     },
@@ -1178,7 +1178,7 @@
       "categories": [
         "opera-ballet"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3674313,
       "lon": 4.9012206
     },
@@ -1196,7 +1196,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "judy-chicago-revelations",
@@ -1216,7 +1216,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3671491,
       "lon": 4.9037833
     },
@@ -1233,7 +1233,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "GREASY GURLZ",
@@ -1248,7 +1248,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "T.B.A",
@@ -1263,7 +1263,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "amsterdam-fashion-week",
@@ -1282,7 +1282,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "dutch-theatre-festival",
@@ -1301,7 +1301,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "amsterdam-fringe-festival",
@@ -1320,7 +1320,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "DIEP: season kickoff — informal get-together",
@@ -1336,7 +1336,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "amsterdam-city-swim",
@@ -1354,7 +1354,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "DIEP Seminar: PK Mohanty",
@@ -1371,7 +1371,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "open-monumentendag",
@@ -1390,7 +1390,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "jordaan-festival",
@@ -1409,7 +1409,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "DIEP Seminar: Constantino Tsallis",
@@ -1426,7 +1426,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "nadav-kander-the-edge-of-things",
@@ -1446,7 +1446,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3639884,
       "lon": 4.8932631
     },
@@ -1467,7 +1467,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "dam-tot-damloop",
@@ -1486,7 +1486,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "DIEP Seminar: Deb Panja",
@@ -1503,7 +1503,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "experimentation",
@@ -1523,7 +1523,7 @@
       "categories": [
         "clubbing-electronic"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3693692,
       "lon": 4.9012497
     },
@@ -1543,7 +1543,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "ambacht-in-beeld-festival",
@@ -1563,7 +1563,7 @@
         "park-square",
         "film-media"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "the-best-of-adele",
@@ -1581,7 +1581,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "One Last Time",
@@ -1595,7 +1595,7 @@
         "sex-positive",
         "clubbing-electronic"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "afrovibes-festival",
@@ -1615,7 +1615,7 @@
         "park-square",
         "film-media"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "flamenco-biennale",
@@ -1634,7 +1634,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "DIEP Seminar: Eric De Giuli",
@@ -1651,7 +1651,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "willem-de-kooning-at-work",
@@ -1671,7 +1671,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3598431,
       "lon": 4.8850395
     },
@@ -1691,7 +1691,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "national-museum-week",
@@ -1710,7 +1710,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "cinekid-festival",
@@ -1730,7 +1730,7 @@
         "park-square",
         "film-media"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "whistler-dandy-and-disruptor",
@@ -1750,7 +1750,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3583673,
       "lon": 4.88109
     },
@@ -1771,7 +1771,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "the-music-of-the-lord-of-the-rings",
@@ -1789,7 +1789,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "amsterdam-dance-event",
@@ -1808,7 +1808,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "amf-amsterdam",
@@ -1826,7 +1826,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "pan-amsterdam",
@@ -1845,7 +1845,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "the-amsterdam-storytelling-festival",
@@ -1864,7 +1864,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "museum-night",
@@ -1882,7 +1882,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "idfa",
@@ -1901,7 +1901,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "free-open-day-in-the-stedelijk",
@@ -1919,7 +1919,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "sinterklaas-arrival-parade",
@@ -1937,7 +1937,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "tribute-to-ludovico-einaudi",
@@ -1955,7 +1955,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "SUDAN FUNDRAISER",
@@ -1970,7 +1970,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "JAZZ: JLS TRIO",
@@ -1985,7 +1985,7 @@
       "categories": [
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "What’s Our Water Future?",
@@ -2000,7 +2000,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Between Landscapes and Violence: The Role of Our Ecosystems in Conflict",
@@ -2015,7 +2015,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "POEZIË AVOND",
@@ -2030,7 +2030,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "amsterdam-art-week",
@@ -2049,7 +2049,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Het Internationaal Verdrag inzake de Rechten van het Kind en de rechtspraak: een kwestie van tijd, aandacht en lef",
@@ -2064,7 +2064,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Structural Racism in the Netherlands and Europe: What Can We Learn Beyond the US?",
@@ -2079,7 +2079,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "SKEK X SKATE CAFÉ",
@@ -2094,7 +2094,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "g10-festival",
@@ -2113,7 +2113,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "JAZZ: THÉO",
@@ -2128,7 +2128,7 @@
       "categories": [
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Nieuw vaderschap?",
@@ -2143,7 +2143,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "‘Lijm:’ Over psychoanalyse toen en nu",
@@ -2158,7 +2158,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "affordable-art-fair-amsterdam",
@@ -2177,7 +2177,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Plaats maken: over ecologie, zorg en het recht op ruimte",
@@ -2192,7 +2192,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Gevolgd, gemeten, voorspeld: vrijheid in een digitale wereld",
@@ -2207,7 +2207,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "amsterdam-light-festival",
@@ -2226,7 +2226,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Denken in het donker met Nicolas Philibert",
@@ -2241,7 +2241,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "the-spirit-of-amsterdam",
@@ -2260,374 +2260,7 @@
       "categories": [
         "clubbing-electronic"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Samba Sunday with Partido do Samba",
-      "url": "https://contra.weticket.io/samba-sunday-with-partido-do-samba",
-      "startDate": "2026-11-29T14:00:00.000+01:00",
-      "venue": "Contra",
-      "id": "jazzin-60378ade577aa8e1",
-      "source": "jazzin",
-      "sourceName": "Jazzin' Amsterdam",
-      "categories": [
-        "live-music"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3691458,
-      "lon": 4.8950558
-    },
-    {
-      "title": "Groove Beest Familieconcert: Kay Slice",
-      "url": "https://www.bimhuis.nl/agenda/groove-beest-familieconcert-kay-slice/",
-      "startDate": "2026-11-29T14:30:00.000+01:00",
-      "venue": "Bimhuis",
-      "price": "10",
-      "isFree": false,
-      "id": "jazzin-f90457024fb0f47a",
-      "source": "jazzin",
-      "sourceName": "Jazzin' Amsterdam",
-      "categories": [
-        "live-music"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3779694,
-      "lon": 4.9128862
-    },
-    {
-      "title": "Kids Concert • Jong JOC Live! • Jong Jazz orchestra of the Concertgebouw • 5-Jarig Jubileum",
-      "url": "https://zojazz-stage.weticket.io/joc-jong-jazzochestra-van-het-concertgebouw-5-jarig-jubileum",
-      "startDate": "2026-11-29T15:00:00.000+01:00",
-      "venue": "ZOJazz Stage",
-      "id": "jazzin-50deedbc41e95bda",
-      "source": "jazzin",
-      "sourceName": "Jazzin' Amsterdam",
-      "categories": [
-        "live-music",
-        "jazz",
-        "classical"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Paul van der Feen Quartet",
-      "url": "https://www.uiteraarduitermeer.nl/programma",
-      "startDate": "2026-11-29T15:30:00.000+01:00",
-      "venue": "Plofhuis7 (Weesp)",
-      "price": "15",
-      "isFree": false,
-      "id": "jazzin-1d9df4193bb5ec34",
-      "source": "jazzin",
-      "sourceName": "Jazzin' Amsterdam",
-      "categories": [
-        "live-music"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "L’Orchestre Jean LeJeune",
-      "url": "https://cafehetmolenpad.nl/",
-      "startDate": "2026-11-29T16:00:00.000+01:00",
-      "venue": "Cafe Het Molenpad",
-      "price": "Free",
-      "isFree": true,
-      "id": "jazzin-c45532783f8047ff",
-      "source": "jazzin",
-      "sourceName": "Jazzin' Amsterdam",
-      "categories": [
-        "live-music",
-        "free-entry"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3671973,
-      "lon": 4.8828153
-    },
-    {
-      "title": "Erik Verwey Trio",
-      "url": "https://debouledeboule.amsterdam/",
-      "startDate": "2026-11-29T16:00:00.000+01:00",
-      "venue": "De Boule de Boule",
-      "price": "Free",
-      "isFree": true,
-      "id": "jazzin-45f09de27c0d279d",
-      "source": "jazzin",
-      "sourceName": "Jazzin' Amsterdam",
-      "categories": [
-        "live-music",
-        "free-entry"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Liquid & Bones",
-      "url": "https://zaal100.nl/event/29-11-2026-liquidbones/",
-      "startDate": "2026-11-29T16:00:00.000+01:00",
-      "venue": "Zaal 100",
-      "price": "free",
-      "isFree": false,
-      "id": "jazzin-a313684227ca91a1",
-      "source": "jazzin",
-      "sourceName": "Jazzin' Amsterdam",
-      "categories": [
-        "live-music"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3830202,
-      "lon": 4.8780599
-    },
-    {
-      "title": "Jazz De Boule",
-      "url": "https://debouledeboule.amsterdam/events/",
-      "startDate": "2026-11-29T16:00:00.000+01:00",
-      "venue": "De Boule De Boule",
-      "price": "free",
-      "isFree": false,
-      "id": "jazzin-7b679d979b15f8c2",
-      "source": "jazzin",
-      "sourceName": "Jazzin' Amsterdam",
-      "categories": [
-        "live-music",
-        "jazz"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "MKZ Eetcafé: Boardgame Night!",
-      "url": "https://radar.squat.net/en/node/563226",
-      "venue": "MKZ",
-      "address": "Eerste Schinkelstraat 16, Amsterdam",
-      "startDate": "2026-11-29T16:00:00+01:00",
-      "tags": [
-        "bar/cafe",
-        "food",
-        "vegan"
-      ],
-      "id": "radar-squat-a6a961d11662d589",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Jazz op zondag feat. Rolf Delfos",
-      "url": "https://www.jazzengel.nl/",
-      "startDate": "2026-11-29T16:30:00.000+01:00",
-      "venue": "Café de Engelbewaarder",
-      "id": "jazzin-4ab9f3ee91fa3d5b",
-      "source": "jazzin",
-      "sourceName": "Jazzin' Amsterdam",
-      "categories": [
-        "live-music",
-        "jazz"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3702265,
-      "lon": 4.8984411
-    },
-    {
-      "title": "Live Jazz bij de Olifant: Willem ten Sythoff / Tomek van Leeuwen / Jim van de Klundert",
-      "url": "https://degroeneolifant.nl/evenementen/",
-      "startDate": "2026-11-29T17:00:00.000+01:00",
-      "venue": "De Groene Olifant",
-      "price": "Free",
-      "isFree": true,
-      "id": "jazzin-da14069ca36f2191",
-      "source": "jazzin",
-      "sourceName": "Jazzin' Amsterdam",
-      "categories": [
-        "live-music",
-        "jazz",
-        "free-entry"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3640109,
-      "lon": 4.9200038
-    },
-    {
-      "title": "Mirco's Stormy Sunday Session",
-      "url": "https://www.cafedepianist.nl/agenda-live-muziek/",
-      "startDate": "2026-11-29T17:00:00.000+01:00",
-      "venue": "Café de Pianist",
-      "price": "free",
-      "isFree": false,
-      "id": "jazzin-bec59fc8ed3ba747",
-      "source": "jazzin",
-      "sourceName": "Jazzin' Amsterdam",
-      "categories": [
-        "live-music"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3834476,
-      "lon": 4.8723709
-    },
-    {
-      "title": "Sandunguera Party",
-      "url": "https://www.kompaszaal.nl/agenda/",
-      "startDate": "2026-11-29T17:00:00.000+01:00",
-      "venue": "Kompaszaal",
-      "price": "55",
-      "isFree": false,
-      "id": "jazzin-2cd08e861506bcb0",
-      "source": "jazzin",
-      "sourceName": "Jazzin' Amsterdam",
-      "categories": [
-        "live-music"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3772351,
-      "lon": 4.9400694
-    },
-    {
-      "title": "Mozes Rosenberg & Anton Goudsmit",
-      "url": "https://dekhl.nl/podium/#events",
-      "startDate": "2026-11-29T17:00:00.000+01:00",
-      "venue": "De KHL",
-      "id": "jazzin-9d6dc597a781dfc4",
-      "source": "jazzin",
-      "sourceName": "Jazzin' Amsterdam",
-      "categories": [
-        "live-music"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3740065,
-      "lon": 4.9363092
-    },
-    {
-      "title": "Documentary film fundraiser and dinner by RAFI X Sarjon Azouz",
-      "description": "On November 29th, Rotterdam based organiser Sarjon Azouz and Foundation RAFI from Amsterdam join forces for a soft evening filled with Syrian food, dialogue, fundraising and a screening program about...",
-      "url": "https://plantagedok.nl/event/documentary-film-fundraiser-and-dinner-by-rafi-x-sarjon-azouz/",
-      "imageUrl": "https://plantagedok.nl/wp-content/uploads/2026/11/https___cdn.jpeg",
-      "venue": "Dokzaal",
-      "startDate": "2026-11-29T17:30:00+01:00",
-      "endDate": "2026-11-29T22:00:00+01:00",
-      "price": "12 USD",
-      "isFree": false,
-      "id": "plantagedok-51aba91f238ff7f1",
-      "source": "plantagedok",
-      "sourceName": "Plantage Dok",
-      "categories": [
-        "film-media"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Ben Folds",
-      "url": "https://www.concertgebouw.nl/en/concerts/46325257-ben-folds",
-      "venue": "Concertgebouw – Main Hall",
-      "startDate": "2026-11-29T18:30:00.000Z",
-      "id": "concertgebouw-8885f6a3e4b0f880",
-      "source": "concertgebouw",
-      "sourceName": "Het Concertgebouw",
-      "categories": [
-        "classical"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3561982,
-      "lon": 4.8790448
-    },
-    {
-      "title": "KRAZY HEAVY BAG WORKOUT",
-      "url": "https://radar.squat.net/en/node/598496",
-      "address": "Rapenburg 51, Amsterdam",
-      "startDate": "2026-11-29T18:30:00+01:00",
-      "id": "radar-squat-9df31adf3f360de3",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3716806,
-      "lon": 4.9090084
-    },
-    {
-      "title": "Ondertussen, met muziek van Ernst Reijseger",
-      "url": "https://theaterderichel.nl/evenementen/ondertussen-joost-ii-sickenga/",
-      "startDate": "2026-11-29T20:00:00.000+01:00",
-      "venue": "theater De Richel",
-      "price": "22.5",
-      "isFree": false,
-      "id": "jazzin-df791394c84224b5",
-      "source": "jazzin",
-      "sourceName": "Jazzin' Amsterdam",
-      "categories": [
-        "live-music"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3711377,
-      "lon": 4.8900858
-    },
-    {
-      "title": "Ondertussen - Joost II Sickenga",
-      "url": "https://theaterderichel.nl/evenementen/ondertussen-joost-ii-sickenga/",
-      "startDate": "2026-11-29T20:00:00.000+01:00",
-      "venue": "Theater De Richel",
-      "price": "22.5",
-      "isFree": false,
-      "id": "jazzin-df791394c84224b5",
-      "source": "jazzin",
-      "sourceName": "Jazzin' Amsterdam",
-      "categories": [
-        "live-music"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3711377,
-      "lon": 4.8900858
-    },
-    {
-      "title": "Scarred Hearts",
-      "url": "https://radar.squat.net/en/event/amsterdam/jeffreys-cinemas/2026-11-29/scarred-hearts",
-      "venue": "Budapest",
-      "address": "Pesthuislaan, Amsterdam",
-      "startDate": "2026-11-29T20:00:00+01:00",
-      "tags": [
-        "film"
-      ],
-      "id": "radar-squat-b37c7d20ef5b135d",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "film-media"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Jasper Blom, Felix Schlarmann & Sean Fasciani – WonderYears",
-      "url": "https://www.bimhuis.nl/agenda/jasper-blom-felix-schlarmann-sean-fasciani-wonderyears/",
-      "startDate": "2026-11-29T20:30:00.000+01:00",
-      "venue": "Bimhuis",
-      "description": "Three improvisers rediscover the work of one of the most creative songwriters of all time, Stevie Wonder.",
-      "price": "13",
-      "isFree": false,
-      "id": "jazzin-421b606dff483c0d",
-      "source": "jazzin",
-      "sourceName": "Jazzin' Amsterdam",
-      "categories": [
-        "live-music",
-        "jazz"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3779694,
-      "lon": 4.9128862
-    },
-    {
-      "title": "🎬 Chronovisor (2026)",
-      "url": "https://radar.squat.net/en/node/602273",
-      "venue": "Filmhuis Cavia",
-      "address": "Van Hallstraat 52-1, Amsterdam",
-      "startDate": "2026-11-29T20:30:00+01:00",
-      "tags": [
-        "experimental"
-      ],
-      "id": "radar-squat-48ed1a73c2569c26",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "JAZZ: CHRISTOPHER PEREZ QUARTET",
@@ -2642,7 +2275,7 @@
       "categories": [
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "the-world-of-john-williams",
@@ -2660,40 +2293,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "KABRA | Herbal treatment & massage",
-      "url": "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-11-30/kabra-herbal-treatment-massage",
-      "venue": "NieuwLand",
-      "address": "Pieter Nieuwlandstraat 93, Amsterdam",
-      "startDate": "2026-11-30T00:00:00+01:00",
-      "tags": [
-        "BiPoC, QTBIPOC, somatics, Care, care work"
-      ],
-      "id": "radar-squat-3e1b9353aef08f66",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Amsterdam Street Medics",
-      "url": "https://radar.squat.net/en/event/amsterdam/vrankrijk/2026-11-30/amsterdam-street-medics",
-      "venue": "Vrankrijk",
-      "address": "Spuistraat 216, Amsterdam",
-      "startDate": "2026-11-30T00:00:00+01:00",
-      "id": "radar-squat-36b254d4700eb0f0",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3716913,
-      "lon": 4.8892221
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "MKZ Studycafé",
@@ -2712,7 +2312,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "We are back!:Good Yoga",
@@ -2725,7 +2325,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3716806,
       "lon": 4.9090084
     },
@@ -2748,7 +2348,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Dougal Hallowes",
@@ -2763,7 +2363,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -2782,7 +2382,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "AFA Amsterdam Food against fascism",
@@ -2799,7 +2399,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "BPW Woonspreekuur",
@@ -2817,7 +2417,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3769262,
       "lon": 4.894338
     },
@@ -2834,7 +2434,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Yoga -- Level 2 & 3 (for Iyengar Yoga practitioners)",
@@ -2851,7 +2451,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Toegang tot abortuszorg",
@@ -2866,7 +2466,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Ondertussen, met muziek van Ernst Reijseger",
@@ -2881,7 +2481,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3711377,
       "lon": 4.8900858
     },
@@ -2901,7 +2501,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.354338,
       "lon": 4.8553367
     },
@@ -2919,7 +2519,7 @@
         "live-music",
         "classical"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3556688,
       "lon": 4.8796756
     },
@@ -2935,7 +2535,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3842727,
       "lon": 4.8887335
     },
@@ -2954,7 +2554,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.374158,
       "lon": 4.8726931
     },
@@ -2973,7 +2573,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "41639297-DC8A-4FFD-97CD-4CF14129646F",
@@ -2990,7 +2590,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Yoga -- Special Class (chronic issues, injuries, etc.)",
@@ -3007,7 +2607,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "ABC Community  Bike Repair",
@@ -3022,7 +2622,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3716913,
       "lon": 4.8892221
     },
@@ -3039,7 +2639,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Vegan Voku and Free Market",
@@ -3059,7 +2659,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Handel's Messiah with Maarten Engeltjes and PRJCT Amsterdam",
@@ -3073,7 +2673,7 @@
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3561982,
       "lon": 4.8790448
     },
@@ -3089,7 +2689,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Kraakspreekuur Oost",
@@ -3108,7 +2708,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Samuel Hasselhorn and Ammiel Bushakevitz: Schubert",
@@ -3122,7 +2722,7 @@
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3561982,
       "lon": 4.8790448
     },
@@ -3139,7 +2739,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3772351,
       "lon": 4.9400694
     },
@@ -3158,23 +2758,7 @@
         "jazz",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Mythos. Ancient tales from all around the world.",
-      "url": "https://mezrab.nl/events/mythos-ancient-tales-from-all-around-the-world-2026-12-01/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-01T20:00:00",
-      "dateText": "Tue 1.12 | 20:00",
-      "id": "mezrab-f06cd3755af3b6a3",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Ondertussen, met muziek van Ernst Reijseger",
@@ -3189,7 +2773,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3711377,
       "lon": 4.8900858
     },
@@ -3206,7 +2790,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3661289,
       "lon": 4.9001341
     },
@@ -3221,7 +2805,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3623349,
       "lon": 4.9039264
     },
@@ -3238,7 +2822,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3711377,
       "lon": 4.8900858
     },
@@ -3255,7 +2839,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Jazzcafé!",
@@ -3270,7 +2854,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -3289,7 +2873,7 @@
         "jazz",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3531732,
       "lon": 4.9318944
     },
@@ -3308,7 +2892,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -3323,7 +2907,7 @@
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3561982,
       "lon": 4.8790448
     },
@@ -3344,7 +2928,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3601403,
       "lon": 4.8656923
     },
@@ -3364,7 +2948,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Arab Spring class",
@@ -3382,7 +2966,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Vlaggen voor Palestina - West",
@@ -3400,26 +2984,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Early Wednesday @ MKZ",
-      "url": "https://radar.squat.net/en/event/amsterdam/mkz/2026-12-02/early-wednesday-mkz",
-      "venue": "MKZ",
-      "address": "Eerste Schinkelstraat 16, Amsterdam",
-      "startDate": "2026-12-02T17:00:00+01:00",
-      "tags": [
-        "bar/cafe",
-        "food",
-        "vegan"
-      ],
-      "id": "radar-squat-8379749a02ed4845",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Restaurant: Yayang",
@@ -3434,63 +2999,9 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
-    },
-    {
-      "title": "Yoga --  All Levels All Welcome",
-      "url": "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-02/yoga-all-levels-all-welcome",
-      "venue": "NieuwLand",
-      "address": "Pieter Nieuwlandstraat 93, Amsterdam",
-      "startDate": "2026-12-02T18:00:00+01:00",
-      "tags": [
-        "course/workshop"
-      ],
-      "id": "radar-squat-bc60edacb327f8ef",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "KRAZY HEAVY BAG WORKOUT",
-      "url": "https://radar.squat.net/en/node/598497",
-      "address": "Rapenburg 51, Amsterdam",
-      "startDate": "2026-12-02T18:30:00+01:00",
-      "id": "radar-squat-9ce5c89418c117c2",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3716806,
-      "lon": 4.9090084
-    },
-    {
-      "title": "Open practice & social night - RoR Amsterdam",
-      "url": "https://radar.squat.net/en/event/amsterdam/rhythms-resistance-amsterdam/2026-12-02/open-practice-social-night-ror-amsterdam",
-      "venue": "Vondelbunker",
-      "address": "Vondelpark 8a, Amsterdam",
-      "startDate": "2026-12-02T18:30:00+01:00",
-      "endDate": "2026-12-02T23:00:00+01:00",
-      "tags": [
-        "bar/cafe",
-        "course/workshop",
-        "meeting",
-        "music/concert",
-        "RoR, drumming"
-      ],
-      "id": "radar-squat-84de41384d704dfc",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
     },
     {
       "title": "Vocal Night",
@@ -3503,43 +3014,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Vegan Taalcafé",
-      "url": "https://radar.squat.net/en/event/amsterdam/bollox/2026-12-02/vegan-taalcafe",
-      "venue": "Infokafee Bollox",
-      "address": "Eerste Schinkelstraat 14-16, Amsterdam",
-      "startDate": "2026-12-02T19:00:00+01:00",
-      "tags": [
-        "course/workshop",
-        "language"
-      ],
-      "id": "radar-squat-9125d4b2c7241244",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Zine nites Amsterdam - come make zines!",
-      "url": "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-02/zine-nites-amsterdam-come-make-zines",
-      "venue": "NieuwLand",
-      "address": "Pieter Nieuwlandstraat 93, Amsterdam",
-      "startDate": "2026-12-02T19:00:00+01:00",
-      "tags": [
-        "course/workshop",
-        "work space/diy"
-      ],
-      "id": "radar-squat-2948a09d4ffe7f12",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Iván Fischer conducts Stravinsky's Firebird with the Concertgebouw Orchestra",
@@ -3553,7 +3028,7 @@
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3561982,
       "lon": 4.8790448
     },
@@ -3569,44 +3044,9 @@
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3561982,
       "lon": 4.8790448
-    },
-    {
-      "title": "Hackerspace Social Evening",
-      "url": "https://radar.squat.net/en/event/amsterdam/technologia-incognita/2026-12-02/hackerspace-social-evening",
-      "venue": "Technologia Incognita",
-      "address": "Louwesweg, Amsterdam",
-      "startDate": "2026-12-02T19:30:00+01:00",
-      "tags": [
-        "work space/diy"
-      ],
-      "id": "radar-squat-16408eb8e432550b",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.34557,
-      "lon": 4.8264646
-    },
-    {
-      "title": "Open Stage Storytelling Night",
-      "url": "https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-02/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-02T20:00:00",
-      "dateText": "Wed 2.12 | 20:00",
-      "id": "mezrab-79df46f9fede58d1",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
     },
     {
       "title": "Joe Jackson - Hope and Fury Tour 2026",
@@ -3619,7 +3059,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3623349,
       "lon": 4.9039264
     },
@@ -3636,7 +3076,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Martyn3024",
@@ -3653,7 +3093,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -3670,7 +3110,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -3687,7 +3127,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3755725,
       "lon": 4.9007878
     },
@@ -3704,7 +3144,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.370056,
       "lon": 4.8777163
     },
@@ -3720,98 +3160,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "WTF Queer Wednesday NO VOKU/ WTF Q MTG",
-      "url": "https://radar.squat.net/en/event/amsterdam/vrankrijk/2026-12-02/wtf-queer-wednesday-no-voku-wtf-q-mtg",
-      "venue": "Vrankrijk",
-      "address": "Spuistraat 216, Amsterdam",
-      "startDate": "2026-12-02T21:00:00+01:00",
-      "endDate": "2026-12-03T01:00:00+01:00",
-      "tags": [
-        "queer, social"
-      ],
-      "id": "radar-squat-c8d7f1e632e75ee0",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3716913,
-      "lon": 4.8892221
-    },
-    {
-      "title": "KABRA | Acupuncture & Cupping",
-      "url": "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-03/kabra-acupuncture-cupping",
-      "venue": "NieuwLand",
-      "address": "Pieter Nieuwlandstraat 93, Amsterdam",
-      "startDate": "2026-12-03T00:00:00+01:00",
-      "tags": [
-        "BiPoC, QTBIPOC, somatics, Care, care work"
-      ],
-      "id": "radar-squat-05752a9f5c964d40",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Er is weer Good Yoga!",
-      "url": "https://radar.squat.net/en/node/585682",
-      "address": "Rapenburg 51, Amsterdam",
-      "startDate": "2026-12-03T12:00:00+01:00",
-      "id": "radar-squat-82d29ba5b0607aac",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3716806,
-      "lon": 4.9090084
-    },
-    {
-      "title": "Lunch at Café Gilde",
-      "url": "https://radar.squat.net/en/event/amsterdam/cafe-gilde/2026-12-03/lunch-cafe-gilde",
-      "venue": "OT301",
-      "address": "Overtoom 301, Amsterdam",
-      "startDate": "2026-12-03T12:00:00+01:00",
-      "endDate": "2026-12-03T17:00:00+01:00",
-      "tags": [
-        "bar/cafe",
-        "food"
-      ],
-      "id": "radar-squat-00c71468ab707450",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3601403,
-      "lon": 4.8656923
-    },
-    {
-      "title": "Infocafe Bollox",
-      "url": "https://radar.squat.net/en/event/amsterdam/bollox/2026-12-03/infocafe-bollox",
-      "venue": "Infokafee Bollox",
-      "address": "Eerste Schinkelstraat 14-16, Amsterdam",
-      "startDate": "2026-12-03T14:00:00+01:00",
-      "tags": [
-        "bar/cafe",
-        "book shop/info shop/library"
-      ],
-      "id": "radar-squat-788fd7deccdac92e",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Dok Night – feministisch kunstfestival Cunt & Kunst",
@@ -3829,29 +3178,7 @@
         "live-music",
         "film-media"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Multilingual Anarchist Distro",
-      "url": "https://radar.squat.net/en/event/amsterdam/verdieping/2026-12-03/multilingual-anarchist-distro",
-      "venue": "De Verdieping (bij Kaboem)",
-      "address": "Anna Spenglerstraat 83, Amsterdam",
-      "startDate": "2026-12-03T16:00:00+01:00",
-      "endDate": "2026-12-03T20:00:00+01:00",
-      "tags": [
-        "book shop/info shop/library",
-        "discussion/presentation",
-        "exhibition",
-        "meeting",
-        "work space/diy"
-      ],
-      "id": "radar-squat-30cdfe763482a66b",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "The Far Right and German Society From 1970 to 2000",
@@ -3866,7 +3193,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Restaurant: Sisi & Sevgi koken",
@@ -3881,84 +3208,9 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
-    },
-    {
-      "title": "DOK Night",
-      "url": "https://radar.squat.net/en/event/amsterdam/plantage-dok/2026-12-03/dok-night",
-      "venue": "Dokhuis Galerie",
-      "address": "Plantage Doklaan 8-12, Amsterdam",
-      "startDate": "2026-12-03T18:00:00+01:00",
-      "endDate": "2026-12-03T23:00:00+01:00",
-      "tags": [
-        "bar/cafe",
-        "exhibition",
-        "film",
-        "food",
-        "music/concert"
-      ],
-      "id": "radar-squat-5b174c860b9fae70",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "film-media"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "MKZ Eetcafé",
-      "url": "https://radar.squat.net/en/node/596288",
-      "venue": "MKZ",
-      "address": "Eerste Schinkelstraat 16, Amsterdam",
-      "startDate": "2026-12-03T19:00:00+01:00",
-      "tags": [
-        "bar/cafe",
-        "food",
-        "vegan"
-      ],
-      "id": "radar-squat-f942a79a6d230f9e",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Voku for financial support for those arrested in Athens at Tempi demonstration",
-      "url": "https://radar.squat.net/en/event/amsterdam/joes-garage/2026-12-03/voku-financial-support-those-arrested-athens-tempi",
-      "venue": "Joe's Garage",
-      "address": "Pretoriusstraat 43, Amsterdam",
-      "startDate": "2026-12-03T19:00:00+01:00",
-      "tags": [
-        "food"
-      ],
-      "id": "radar-squat-75e6c35ff7aac42f",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "demonstration"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "AAAH!!! Anarchist Action Assistance Hour",
-      "url": "https://radar.squat.net/en/event/amsterdam/vrankrijk/2026-12-03/aaah-anarchist-action-assistance-hour",
-      "venue": "Vrankrijk",
-      "address": "Spuistraat 216, Amsterdam",
-      "startDate": "2026-12-03T19:00:00+01:00",
-      "endDate": "2026-12-03T20:30:00+01:00",
-      "id": "radar-squat-9a0b27915f1e245e",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3716913,
-      "lon": 4.8892221
     },
     {
       "title": "Iván Fischer conducts Stravinsky's Firebird with the Concertgebouw Orchestra",
@@ -3972,7 +3224,7 @@
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3561982,
       "lon": 4.8790448
     },
@@ -3990,7 +3242,7 @@
         "live-music",
         "park-square"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3647777,
       "lon": 4.8810734
     },
@@ -4009,7 +3261,7 @@
         "jazz",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3537525,
       "lon": 4.9117913
     },
@@ -4024,7 +3276,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.374158,
       "lon": 4.8726931
     },
@@ -4041,7 +3293,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3698193,
       "lon": 4.9030343
     },
@@ -4058,7 +3310,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -4075,7 +3327,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -4092,7 +3344,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Joan Fort & Oscar Ployart's Electric Quartet",
@@ -4105,7 +3357,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -4122,7 +3374,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "‘Dronken van vreugde’ in de wetenschap: pionierende vrouwen",
@@ -4137,66 +3389,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Chaos Amsterdam",
-      "url": "https://radar.squat.net/en/event/amsterdam/chaos-amsterdam/2026-12-03/chaos-amsterdam",
-      "venue": "Budapest",
-      "address": "Pesthuislaan, Amsterdam",
-      "startDate": "2026-12-03T20:00:00+01:00",
-      "tags": [
-        "bar/cafe",
-        "discussion/presentation",
-        "meeting",
-        "ccc"
-      ],
-      "id": "radar-squat-430ffa308d4c2886",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "TAKKEHERRIE - Tante Leen",
-      "url": "https://radar.squat.net/en/event/amsterdam/tkland-vrijstraat/2026-12-10/takkeherrie-sonny-and-jets-0",
-      "venue": "Takland",
-      "address": "Taksteeg 6, Amsterdam",
-      "startDate": "2026-12-03T20:00:00+01:00",
-      "endDate": "2026-12-03T22:30:00+01:00",
-      "tags": [
-        "bar/cafe",
-        "music/concert"
-      ],
-      "id": "radar-squat-da9c8d6a7c241588",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "DIS FIG (US) + ASCH",
-      "url": "https://radar.squat.net/en/event/amsterdam/occii/2026-12-03/dis-fig-us-asch",
-      "venue": "OCCII",
-      "address": "Amstelveenseweg 134, Amsterdam",
-      "startDate": "2026-12-03T20:00:00+01:00",
-      "endDate": "2026-12-03T23:00:00+01:00",
-      "tags": [
-        "music"
-      ],
-      "id": "radar-squat-42ae8cc07949b58e",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.354338,
-      "lon": 4.8553367
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Silje Nergaard",
@@ -4212,7 +3405,7 @@
         "live-music",
         "classical"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3556688,
       "lon": 4.8796756
     },
@@ -4227,7 +3420,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3618546,
       "lon": 4.8647467
     },
@@ -4245,7 +3438,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3834476,
       "lon": 4.8723709
     },
@@ -4264,7 +3457,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -4282,7 +3475,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Henk Kraaijeveld & Daan Herweg",
@@ -4297,239 +3490,9 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3755725,
       "lon": 4.9007878
-    },
-    {
-      "title": "Nutty Anita's presents Carlos Montoya and Sharon Em",
-      "url": "https://radar.squat.net/en/event/littleelfevents/2026-12-03/nutty-anitas-presents-carlos-montoya-and-sharon-em",
-      "venue": "De Nieuwe Anita",
-      "address": "Frederik Hendrikstraat 111, Amsterdam",
-      "startDate": "2026-12-03T20:30:00+01:00",
-      "tags": [
-        "bar/cafe",
-        "food",
-        "meeting",
-        "music/concert",
-        "party",
-        "theater",
-        "Comedy in English"
-      ],
-      "id": "radar-squat-eeaffd62cfb9566a",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.374158,
-      "lon": 4.8726931
-    },
-    {
-      "title": "Smoke",
-      "url": "https://radar.squat.net/en/event/amsterdam/jeffreys-cinemas/2026-12-03/smoke",
-      "venue": "Huis de Pinto",
-      "address": "St. Antoniesbreestraat, Amsterdam",
-      "startDate": "2026-12-03T20:30:00+01:00",
-      "tags": [
-        "film"
-      ],
-      "id": "radar-squat-fada5b6176bc909b",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "film-media"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.370111,
-      "lon": 4.9009202
-    },
-    {
-      "title": "Banda Entopica ★ Traditional Street Band from Greece ★ Salón Sonoro ♫",
-      "url": "https://mezrab.nl/events/banda-entopica/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-03T21:00:00",
-      "dateText": "Thu 3.12 | 21:00",
-      "id": "mezrab-e5f5d4ac954a321a",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "FC KRAAK BARNIGHT",
-      "url": "https://radar.squat.net/en/event/amsterdam/fc-kraak/2026-12-03/fc-kraak-barnight",
-      "venue": "FC Kraak",
-      "address": "Radioweg 96, Amsterdam",
-      "startDate": "2026-12-03T21:00:00+01:00",
-      "tags": [
-        "bar/cafe",
-        "food",
-        "music/concert",
-        "party"
-      ],
-      "id": "radar-squat-9864146705a0a4ae",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "[AFF 2026] Anarchist Film Festival Amsterdam 2026",
-      "url": "https://radar.squat.net/en/event/amsterdam/anarchist-group-amsterdam/2026-12-04/aff-2026-anarchist-film-festival-amsterdam-2026",
-      "venue": "Filmhuis Cavia",
-      "address": "Van Hallstraat 52-1, Amsterdam",
-      "startDate": "2026-12-04T00:00:00+01:00",
-      "endDate": "2026-12-06T00:00:00+01:00",
-      "tags": [
-        "bar/cafe",
-        "book shop/info shop/library",
-        "film"
-      ],
-      "id": "radar-squat-4e20c659538696ff",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "park-square",
-        "film-media"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Good Morning Yoga - All Levels All Welcome",
-      "url": "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-04/good-morning-yoga-all-levels-all-welcome",
-      "venue": "NieuwLand",
-      "address": "Pieter Nieuwlandstraat 93, Amsterdam",
-      "startDate": "2026-12-04T07:15:00+01:00",
-      "tags": [
-        "course/workshop"
-      ],
-      "id": "radar-squat-0a9058ee92b80040",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Yoga -- Level 2 & 3 (for Iyengar Yoga practitioners)",
-      "url": "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-04/yoga-level-2-3-iyengar-yoga-practitioners",
-      "venue": "NieuwLand",
-      "address": "Pieter Nieuwlandstraat 93, Amsterdam",
-      "startDate": "2026-12-04T08:30:00+01:00",
-      "tags": [
-        "course/workshop"
-      ],
-      "id": "radar-squat-75375395c139c180",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Yoga ⊙",
-      "url": "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-04/yoga",
-      "venue": "NieuwLand",
-      "address": "Pieter Nieuwlandstraat 93, Amsterdam",
-      "startDate": "2026-12-04T12:00:00+01:00",
-      "endDate": "2026-12-04T13:45:00+01:00",
-      "tags": [
-        "course/workshop"
-      ],
-      "id": "radar-squat-1bc93a5209d46d06",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Lunch at Café Gilde",
-      "url": "https://radar.squat.net/en/event/amsterdam/cafe-gilde/2026-12-04/lunch-cafe-gilde",
-      "venue": "OT301",
-      "address": "Overtoom 301, Amsterdam",
-      "startDate": "2026-12-04T12:00:00+01:00",
-      "endDate": "2026-12-04T17:00:00+01:00",
-      "tags": [
-        "bar/cafe",
-        "food"
-      ],
-      "id": "radar-squat-49967cc653759f1b",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3601403,
-      "lon": 4.8656923
-    },
-    {
-      "title": "Infocafe Bollox",
-      "url": "https://radar.squat.net/en/event/amsterdam/bollox/2026-12-04/infocafe-bollox",
-      "venue": "Infokafee Bollox",
-      "address": "Eerste Schinkelstraat 14-16, Amsterdam",
-      "startDate": "2026-12-04T14:00:00+01:00",
-      "tags": [
-        "bar/cafe",
-        "book shop/info shop/library"
-      ],
-      "id": "radar-squat-8569bdf7bf5a5130",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "[AFF 2026] Where Russia Ends + A Small Digression",
-      "url": "https://radar.squat.net/en/event/amsterdam/anarchist-group-amsterdam/2026-12-04/aff-2026-where-russia-ends-small-digression",
-      "venue": "Filmhuis Cavia",
-      "address": "Van Hallstraat 52-1, Amsterdam",
-      "startDate": "2026-12-04T17:00:00+01:00",
-      "tags": [
-        "film"
-      ],
-      "id": "radar-squat-9e53c7cef29867e0",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "film-media"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Dinner at Café Gilde",
-      "url": "https://radar.squat.net/en/event/amsterdam/cafe-gilde/2026-12-04/dinner-cafe-gilde",
-      "venue": "OT301",
-      "address": "Overtoom 301, Amsterdam",
-      "startDate": "2026-12-04T17:00:00+01:00",
-      "endDate": "2026-12-04T22:00:00+01:00",
-      "tags": [
-        "bar/cafe",
-        "food"
-      ],
-      "id": "radar-squat-c7a5746364803180",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3601403,
-      "lon": 4.8656923
     },
     {
       "title": "T.B.A.",
@@ -4542,7 +3505,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Kerstdinershow (met Willeke Schoonewille & Joop Tertaas)",
@@ -4558,7 +3521,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Maite Hontelé & La Novia",
@@ -4573,7 +3536,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3647777,
       "lon": 4.8810734
     },
@@ -4590,7 +3553,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3647777,
       "lon": 4.8810734
     },
@@ -4605,68 +3568,9 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3691458,
       "lon": 4.8950558
-    },
-    {
-      "title": "LAG social evening",
-      "url": "https://radar.squat.net/en/event/amsterdam/lag/2026-12-04/lag-social-evening",
-      "venue": "LAG",
-      "address": "Eerste Schinkelstraat 14-16, Amsterdam",
-      "startDate": "2026-12-04T19:00:00+01:00",
-      "tags": [
-        "advice/help/office hours",
-        "bar/cafe",
-        "book shop/info shop/library",
-        "guided tour",
-        "work space/diy"
-      ],
-      "id": "radar-squat-72af3267a9449169",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "MKZ Eetcafé",
-      "url": "https://radar.squat.net/en/node/596289",
-      "venue": "MKZ",
-      "address": "Eerste Schinkelstraat 16, Amsterdam",
-      "startDate": "2026-12-04T19:00:00+01:00",
-      "tags": [
-        "bar/cafe",
-        "food",
-        "vegan"
-      ],
-      "id": "radar-squat-8b8bc6cad71fec2c",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Friday Pirate Kitchen and Punk Night",
-      "url": "https://radar.squat.net/en/event/amsterdam/vrankrijk/2026-12-04/friday-pirate-kitchen-and-punk-night",
-      "venue": "Vrankrijk",
-      "address": "Spuistraat 216, Amsterdam",
-      "startDate": "2026-12-04T19:00:00+01:00",
-      "tags": [
-        "bar/cafe"
-      ],
-      "id": "radar-squat-0a88f1eea08a56be",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3716913,
-      "lon": 4.8892221
     },
     {
       "title": "Iván Fischer conducts Stravinsky's Firebird with the Concertgebouw Orchestra",
@@ -4680,7 +3584,7 @@
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3561982,
       "lon": 4.8790448
     },
@@ -4696,25 +3600,9 @@
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3561982,
       "lon": 4.8790448
-    },
-    {
-      "title": "Mezrab Friday Night Storytelling",
-      "url": "https://mezrab.nl/events/mezrab-friday-night-storytelling-2-2026-12-04/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-04T20:00:00",
-      "dateText": "Fri 4.12 | 20:00",
-      "id": "mezrab-57f8c94ec7da72fd",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
     },
     {
       "title": "Hidden Jazz Club",
@@ -4728,7 +3616,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3612779,
       "lon": 4.8967933
     },
@@ -4743,7 +3631,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Artvark – Four Fathers",
@@ -4760,7 +3648,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -4778,7 +3666,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3639551,
       "lon": 4.9384292
     },
@@ -4795,7 +3683,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3772351,
       "lon": 4.9400694
     },
@@ -4811,7 +3699,7 @@
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3561982,
       "lon": 4.8790448
     },
@@ -4828,7 +3716,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -4846,7 +3734,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Leo Bouwmeester",
@@ -4859,7 +3747,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "12th Annual Chanukah Concert – Freedom!",
@@ -4873,25 +3761,9 @@
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3561982,
       "lon": 4.8790448
-    },
-    {
-      "title": "The Original Mezrab Comedy Night",
-      "url": "https://mezrab.nl/events/the-original-mezrab-comedy-night-31/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-05T20:00:00",
-      "dateText": "Sat 5.12 | 20:00",
-      "id": "mezrab-0a918737aebe36e3",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
     },
     {
       "title": "Groove sessions with Diana Sidibè",
@@ -4904,7 +3776,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -4919,7 +3791,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Dave Douglas Quartet – Four Freedoms",
@@ -4936,7 +3808,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -4952,7 +3824,7 @@
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3561982,
       "lon": 4.8790448
     },
@@ -4969,7 +3841,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3698193,
       "lon": 4.9030343
     },
@@ -4986,7 +3858,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -5003,7 +3875,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "OSCAM Kinderdag Festival • Merdeka!",
@@ -5017,7 +3889,7 @@
         "live-music",
         "park-square"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Something about Sanna bigband",
@@ -5032,7 +3904,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.4018227,
       "lon": 4.9163471
     },
@@ -5050,7 +3922,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3716857,
       "lon": 4.8832208
     },
@@ -5066,7 +3938,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Jazz op zondag feat. Sophie Hassfurther",
@@ -5080,7 +3952,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3702265,
       "lon": 4.8984411
     },
@@ -5096,7 +3968,7 @@
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3561982,
       "lon": 4.8790448
     },
@@ -5111,7 +3983,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -5128,7 +4000,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.354338,
       "lon": 4.8553367
     },
@@ -5143,9 +4015,10 @@
       "source": "jazzin",
       "sourceName": "Jazzin' Amsterdam",
       "categories": [
-        "live-music"
+        "live-music",
+        "classical"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3556688,
       "lon": 4.8796756
     },
@@ -5164,7 +4037,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -5184,7 +4057,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Lutsa Horvath + Catself",
@@ -5199,7 +4072,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -5214,25 +4087,9 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.4013744,
       "lon": 4.8951228
-    },
-    {
-      "title": "Persian language storytelling night",
-      "url": "https://mezrab.nl/events/persian-language-storytelling-night-12/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-07T19:30:00",
-      "dateText": "Mon 7.12 | 19:30",
-      "id": "mezrab-15bd96ef46a40c66",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
     },
     {
       "title": "Felicity Provan Quartet // Bassemble Önder - Double Bill - twee bands met onalledaagse bezetting",
@@ -5247,7 +4104,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3698193,
       "lon": 4.9030343
     },
@@ -5264,7 +4121,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "1D0DE59B-F60A-4751-87B4-B169CAD210AF",
@@ -5281,7 +4138,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "CvA Big Band o.l.v. Ilja Reijngoud met Ella Zirina",
@@ -5294,7 +4151,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Bilal",
@@ -5309,7 +4166,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3647777,
       "lon": 4.8810734
     },
@@ -5326,25 +4183,9 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3772351,
       "lon": 4.9400694
-    },
-    {
-      "title": "Off the Page",
-      "url": "https://mezrab.nl/events/off-the-page-2-2026-12-08/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-08T20:00:00",
-      "dateText": "Tue 8.12 | 20:00",
-      "id": "mezrab-4bf83c29f0f6da2b",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
     },
     {
       "title": "Doctoral Concert Tony Roe - Tony Roe’s promotieconcert",
@@ -5359,7 +4200,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3698193,
       "lon": 4.9030343
     },
@@ -5376,7 +4217,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Jazzcafé!",
@@ -5391,7 +4232,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -5410,7 +4251,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -5427,25 +4268,9 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
-    },
-    {
-      "title": "Open Stage Storytelling Night",
-      "url": "https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-09/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-09T20:00:00",
-      "dateText": "Wed 9.12 | 20:00",
-      "id": "mezrab-5c6815399583a865",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
     },
     {
       "title": "Sunday Q & Anne Marijke",
@@ -5460,7 +4285,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -5477,7 +4302,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Signals Into the Ether",
@@ -5495,7 +4320,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Jazz | Timothy Banchet, Marjorie Barnes, Cas Jiskoot, Yoran Vroom",
@@ -5509,7 +4334,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Restaurant: Sisi & Sevgi koken",
@@ -5524,7 +4349,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -5543,23 +4368,7 @@
         "live-music",
         "film-media"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "LGBTQ+ Stories",
-      "url": "https://mezrab.nl/events/__trashed/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-10T20:00:00",
-      "dateText": "Thu 10.12 | 20:00",
-      "id": "mezrab-28cb302545aec6b2",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Jazz Thursdays w/ Amsterdam Jazz Trio + Jula Kalshoven & Goldmund super extravagant Christmas Appaloosa",
@@ -5576,7 +4385,7 @@
         "jazz",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3537525,
       "lon": 4.9117913
     },
@@ -5594,7 +4403,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3537525,
       "lon": 4.9117913
     },
@@ -5611,7 +4420,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -5629,7 +4438,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3834476,
       "lon": 4.8723709
     },
@@ -5648,7 +4457,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -5665,7 +4474,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Jazz @ De Richel",
@@ -5682,7 +4491,7 @@
         "jazz",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Nick van den Bos",
@@ -5695,23 +4504,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Mezrab Friday Night Storytelling",
-      "url": "https://mezrab.nl/events/mezrab-friday-night-storytelling-2-2026-12-11/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-11T20:00:00",
-      "dateText": "Fri 11.12 | 20:00",
-      "id": "mezrab-f400a8295744dbf7",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Friday Night Live ft. Isaac Turner",
@@ -5724,7 +4517,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -5739,7 +4532,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Gypsy Jazz Jam",
@@ -5755,7 +4548,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3834476,
       "lon": 4.8723709
     },
@@ -5774,7 +4567,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -5791,7 +4584,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Friday Session",
@@ -5807,7 +4600,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3639551,
       "lon": 4.9384292
     },
@@ -5824,7 +4617,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3772351,
       "lon": 4.9400694
     },
@@ -5841,7 +4634,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "International(e) Polyborrel Amsterdam",
@@ -5857,7 +4650,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3730796,
       "lon": 4.8924534
     },
@@ -5877,7 +4670,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "the-nutcracker-and-the-mouse-king",
@@ -5896,7 +4689,7 @@
       "categories": [
         "opera-ballet"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "12 Hours of Jazz",
@@ -5910,7 +4703,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Trio Robert Vermeulen",
@@ -5923,7 +4716,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3755725,
       "lon": 4.9007878
     },
@@ -5938,7 +4731,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "SHAKE-OUT Party: LIVE: Change The Mood!",
@@ -5951,7 +4744,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.374158,
       "lon": 4.8726931
     },
@@ -5966,7 +4759,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -5981,23 +4774,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Cabaret Saalik presents Rābkah ★ Swana Sounds ★ Libyan food ★ Belly Dance ♫",
-      "url": "https://mezrab.nl/events/cabaret-saalik-rabkah/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-12T20:30:00",
-      "dateText": "Sat 12.12 | 20:30",
-      "id": "mezrab-238ed93c6323ad15",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Tineke Postma Group ft. Theo Bleckmann",
@@ -6014,7 +4791,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -6031,7 +4808,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Samuel Kiel et al.",
@@ -6046,7 +4823,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3718403,
       "lon": 4.9318027
     },
@@ -6068,7 +4845,7 @@
         "park-square",
         "film-media"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Jong Talent | Keep an Eye The Youngsters × Tin Men and the Telephone – Echt waar?",
@@ -6081,7 +4858,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -6098,7 +4875,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -6113,7 +4890,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -6130,7 +4907,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3772351,
       "lon": 4.9400694
     },
@@ -6148,7 +4925,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Amstel Big Band",
@@ -6164,7 +4941,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Bubbling Blue Notes | Bubbling Blue Notes Live Jazz",
@@ -6180,7 +4957,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Kristalhelder",
@@ -6195,25 +4972,9 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
-    },
-    {
-      "title": "Book Launch Rasha Hilwi",
-      "url": "https://mezrab.nl/events/book-launch-rasha-hilwi/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-13T16:00:00",
-      "dateText": "Sun 13.12 | 16:00",
-      "id": "mezrab-c5dc3e2c2185959e",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
     },
     {
       "title": "Alleen Maar Leuke Mensen",
@@ -6228,7 +4989,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3834476,
       "lon": 4.8723709
     },
@@ -6246,7 +5007,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3671973,
       "lon": 4.8828153
     },
@@ -6262,7 +5023,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3702265,
       "lon": 4.8984411
     },
@@ -6280,7 +5041,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Soldiers of Love",
@@ -6293,7 +5054,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3740065,
       "lon": 4.9363092
     },
@@ -6308,25 +5069,9 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3691458,
       "lon": 4.8950558
-    },
-    {
-      "title": "The MezJam",
-      "url": "https://mezrab.nl/events/the-mezjam-2026-12-13/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-13T20:00:00",
-      "dateText": "Sun 13.12 | 20:00",
-      "id": "mezrab-e3497623a61fcdf2",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
     },
     {
       "title": ".multibeat",
@@ -6339,7 +5084,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3837067,
       "lon": 4.9049297
     },
@@ -6358,7 +5103,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -6376,7 +5121,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Arte Feticeira",
@@ -6391,25 +5136,9 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
-    },
-    {
-      "title": "Storytelling Solo: Ben Haggerty, the Grateful & the dead",
-      "url": "https://mezrab.nl/events/storytelling-solo-ben-haggerty-the-grateful-the-dead/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-14T20:00:00",
-      "dateText": "Mon 14.12 | 20:00",
-      "id": "mezrab-566027f46566176e",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
     },
     {
       "title": "Jan van Duikeren & Marcel Veenendaal",
@@ -6424,7 +5153,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3556688,
       "lon": 4.8796756
     },
@@ -6439,7 +5168,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.37579,
       "lon": 4.9100473
     },
@@ -6458,7 +5187,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Sparekey Christmas Special Jazz Session feat Laura Dooge",
@@ -6475,23 +5204,7 @@
         "jazz",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Samizdat: Stories from the Underground",
-      "url": "https://mezrab.nl/events/samizdat-stories-from-the-underground-2-2026-12-15/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-15T20:00:00",
-      "dateText": "Tue 15.12 | 20:00",
-      "id": "mezrab-e07ba0cae614bd91",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Kurt Elling & Jazz Orchestra of the Concertgebouw: Swinging Holidays",
@@ -6508,7 +5221,7 @@
         "jazz",
         "classical"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3556688,
       "lon": 4.8796756
     },
@@ -6525,7 +5238,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -6544,7 +5257,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -6561,7 +5274,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -6576,7 +5289,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Miles (2026)",
@@ -6591,7 +5304,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3647777,
       "lon": 4.8810734
     },
@@ -6609,25 +5322,9 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3730796,
       "lon": 4.8924534
-    },
-    {
-      "title": "Open Stage Storytelling Night",
-      "url": "https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-16/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-16T20:00:00",
-      "dateText": "Wed 16.12 | 20:00",
-      "id": "mezrab-9730b89b43214bdd",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
     },
     {
       "title": "Jazz | Benjamin Herman",
@@ -6641,7 +5338,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "world-christmas-circus",
@@ -6660,7 +5357,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Restaurant: Sisi & Sevgi koken",
@@ -6675,7 +5372,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -6694,7 +5391,7 @@
         "live-music",
         "film-media"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Simple Music Ensemble. Harry Potter",
@@ -6709,7 +5406,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3772351,
       "lon": 4.9400694
     },
@@ -6727,7 +5424,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3852252,
       "lon": 4.9236797
     },
@@ -6746,7 +5443,7 @@
         "jazz",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3537525,
       "lon": 4.9117913
     },
@@ -6765,7 +5462,7 @@
         "jazz",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Oktopedians",
@@ -6780,7 +5477,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -6795,7 +5492,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -6810,7 +5507,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Jazz Jam Session",
@@ -6826,7 +5523,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3834476,
       "lon": 4.8723709
     },
@@ -6845,7 +5542,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -6862,25 +5559,9 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
-    },
-    {
-      "title": "Tarab Machine live ★ Reinventing the golden age of Iraqi and Arab music ♫",
-      "url": "https://mezrab.nl/events/tarab-machine/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-17T21:00:00",
-      "dateText": "Thu 17.12 | 21:00",
-      "id": "mezrab-b40676dae9527a34",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
     },
     {
       "title": "TARAB Machine",
@@ -6895,7 +5576,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -6911,7 +5592,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3399339,
       "lon": 4.9432748
     },
@@ -6929,7 +5610,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Nick van den Bos",
@@ -6942,7 +5623,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Neighbourhood Christmas Dinner + Free Dance Class + Live Music Party",
@@ -6957,25 +5638,9 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3772351,
       "lon": 4.9400694
-    },
-    {
-      "title": "Mezrab Friday Night Storytelling",
-      "url": "https://mezrab.nl/events/mezrab-friday-night-storytelling-2-2026-12-18/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-18T20:00:00",
-      "dateText": "Fri 18.12 | 20:00",
-      "id": "mezrab-a72821c528a6bf48",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
     },
     {
       "title": "New York Jazz meets Jordaan; Nadje Noordhuis (06-49420542)",
@@ -6991,7 +5656,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3723138,
       "lon": 4.8811439
     },
@@ -7009,7 +5674,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.378619,
       "lon": 4.8836352
     },
@@ -7024,7 +5689,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -7039,7 +5704,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Sam Newbould Quintet",
@@ -7056,7 +5721,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -7074,7 +5739,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3639551,
       "lon": 4.9384292
     },
@@ -7092,7 +5757,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3730796,
       "lon": 4.8924534
     },
@@ -7109,7 +5774,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -7124,7 +5789,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3755725,
       "lon": 4.9007878
     },
@@ -7139,7 +5804,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Dutch Jazz Competition",
@@ -7156,25 +5821,9 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3779694,
       "lon": 4.9128862
-    },
-    {
-      "title": "The ALT Mezrab Comedy Night",
-      "url": "https://mezrab.nl/events/the-alt-mezrab-comedy-night-31/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-19T20:00:00",
-      "dateText": "Sat 19.12 | 20:00",
-      "id": "mezrab-bd50b8aab56caa20",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
     },
     {
       "title": "\"A Very Dooge Christmas\" with quartet",
@@ -7189,7 +5838,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.4090285,
       "lon": 4.9089177
     },
@@ -7204,7 +5853,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.374158,
       "lon": 4.8726931
     },
@@ -7219,7 +5868,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -7236,7 +5885,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3755725,
       "lon": 4.9007878
     },
@@ -7253,7 +5902,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3772351,
       "lon": 4.9400694
     },
@@ -7270,7 +5919,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -7289,7 +5938,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -7304,7 +5953,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "L’Orchestre Jean LeJeune",
@@ -7320,25 +5969,9 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3716857,
       "lon": 4.8832208
-    },
-    {
-      "title": "Kerstspecial in de Mezrab met Chardon en Baftig Constellatiom",
-      "url": "https://mezrab.nl/events/kerstspecial-in-de-mezrab-met-chardon-en-baftig-constellatiom/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-20T16:15:00",
-      "dateText": "Sun 20.12 | 16:15",
-      "id": "mezrab-963ce338aec619f0",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
     },
     {
       "title": "Jazz op zondag feat. Bart Wirtz",
@@ -7352,7 +5985,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3702265,
       "lon": 4.8984411
     },
@@ -7369,7 +6002,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3834476,
       "lon": 4.8723709
     },
@@ -7384,7 +6017,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -7399,7 +6032,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "The Preacher Men",
@@ -7416,7 +6049,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -7433,7 +6066,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3698193,
       "lon": 4.9030343
     },
@@ -7452,25 +6085,9 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3779694,
       "lon": 4.9128862
-    },
-    {
-      "title": "Pearls on a String",
-      "url": "https://mezrab.nl/events/pearls-on-a-string-2026-12-22/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-22T20:00:00",
-      "dateText": "Tue 22.12 | 20:00",
-      "id": "mezrab-a4019548f59e7865",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
     },
     {
       "title": "\"A Very Dooge Christmas\" with octet",
@@ -7485,23 +6102,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Open Stage Storytelling Night: Potluck Edition",
-      "url": "https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-23/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-23T20:00:00",
-      "dateText": "Wed 23.12 | 20:00",
-      "id": "mezrab-a89cbc4451e00b8f",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Hidden Jazz Club",
@@ -7515,7 +6116,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3612779,
       "lon": 4.8967933
     },
@@ -7532,7 +6133,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Jazz | Timothy Banchet",
@@ -7546,7 +6147,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Beats, Books & Bites • By Georgy Morhea • A Classic Christmas • 2nd Edition",
@@ -7559,7 +6160,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Jazz Jam Session",
@@ -7575,7 +6176,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3834476,
       "lon": 4.8723709
     },
@@ -7596,7 +6197,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "\"A Very Dooge Christmas\" CHRISTMAS DINNER SHOW with quartet",
@@ -7611,7 +6212,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Christmas Dinner Show with Laura Dooge: A Very Dooge Christmas",
@@ -7624,25 +6225,9 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3691458,
       "lon": 4.8950558
-    },
-    {
-      "title": "Mezrab Friday Night Storytelling",
-      "url": "https://mezrab.nl/events/mezrab-friday-night-storytelling-2-2026-12-25/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-25T20:00:00",
-      "dateText": "Fri 25.12 | 20:00",
-      "id": "mezrab-0a0c23f2467b2aef",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
     },
     {
       "title": "Friday Session",
@@ -7658,7 +6243,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3639551,
       "lon": 4.9384292
     },
@@ -7673,9 +6258,53 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
       "lat": 52.3842727,
       "lon": 4.8887335
+    },
+    {
+      "title": "Het Roode Kerstdiner met live muziek van The Jazz Cat Duo",
+      "url": "https://rooderemise.nl/activiteiten/#:~:text=Het%20Roode%20Kerstdiner%20met%20live%20muziek%20van%20The%20Jazz%20Cat%20Duo",
+      "startDate": "2026-12-26T17:30:00.000+01:00",
+      "venue": "De Roode Remise",
+      "price": "free",
+      "isFree": false,
+      "id": "jazzin-374a2ec0f99aa09c",
+      "source": "jazzin",
+      "sourceName": "Jazzin' Amsterdam",
+      "categories": [
+        "live-music",
+        "jazz"
+      ],
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
+    },
+    {
+      "title": "Christmas Dinner Show: Koen Verlaan sings Frank Sinatra",
+      "url": "https://contra.weticket.io/christmas-dinner-show-koen-verlaan-sings-frank-sinatra",
+      "startDate": "2026-12-26T19:00:00.000+01:00",
+      "venue": "Contra",
+      "id": "jazzin-698bb2f68404212e",
+      "source": "jazzin",
+      "sourceName": "Jazzin' Amsterdam",
+      "categories": [
+        "live-music"
+      ],
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
+      "lat": 52.3691458,
+      "lon": 4.8950558
+    },
+    {
+      "title": "Berend van den Berg",
+      "url": "http://jazzfry.nl/",
+      "startDate": "2026-12-26T19:00:00.000+01:00",
+      "venue": "Café Parisius",
+      "id": "jazzin-1d76c251aeaf6c7e",
+      "source": "jazzin",
+      "sourceName": "Jazzin' Amsterdam",
+      "categories": [
+        "live-music"
+      ],
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "chopin-champagne",
@@ -7693,135 +6322,226 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
-      "title": "Mezrab Comedy Open Mic",
-      "url": "https://mezrab.nl/events/mezrab-comedy-open-mic-2-2026-12-28/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-28T20:00:00",
-      "dateText": "Mon 28.12 | 20:00",
-      "id": "mezrab-805d397d70340e6c",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
+      "title": "Toon Tellegen & het Wisselend Toonkwintet – God onder de mensen",
+      "url": "https://www.bimhuis.nl/agenda/toon-tellegen-het-wisselend-toonkwintet-god-onder-de-mensen/",
+      "startDate": "2026-12-27T14:00:00.000+01:00",
+      "venue": "Bimhuis",
+      "description": "Narrator and quintet combine absurd literature, philosophy and music in a performance about a God who doubts himself.",
+      "price": "13",
+      "isFree": false,
+      "id": "jazzin-25c1abb61ca9e114",
+      "source": "jazzin",
+      "sourceName": "Jazzin' Amsterdam",
+      "categories": [
+        "live-music",
+        "jazz"
+      ],
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
+      "lat": 52.3779694,
+      "lon": 4.9128862
+    },
+    {
+      "title": "Kerstconcert!",
+      "url": "https://www.roodebioscoop.nl/kerstconcert-2",
+      "startDate": "2026-12-27T14:00:00.000+01:00",
+      "venue": "De Roode Bioscoop",
+      "price": "20",
+      "isFree": false,
+      "id": "jazzin-6ba767f9bf358739",
+      "source": "jazzin",
+      "sourceName": "Jazzin' Amsterdam",
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
-      "title": "Welcome to the Playground",
-      "url": "https://mezrab.nl/events/welcome-to-the-playground-2026-12-29/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-29T20:00:00",
-      "dateText": "Tue 29.12 | 20:00",
-      "id": "mezrab-a30735f7023fa167",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
+      "title": "L’Orchestre Jean LeJeune",
+      "url": "https://cafehetmolenpad.nl/",
+      "startDate": "2026-12-27T16:00:00.000+01:00",
+      "venue": "Cafe Het Molenpad",
+      "price": "Free",
+      "isFree": true,
+      "id": "jazzin-061d13fe3288596f",
+      "source": "jazzin",
+      "sourceName": "Jazzin' Amsterdam",
       "categories": [
-        "other"
+        "live-music",
+        "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
+      "lat": 52.3671973,
+      "lon": 4.8828153
     },
     {
-      "title": "Open Stage Storytelling Night",
-      "url": "https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-30/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-30T20:00:00",
-      "dateText": "Wed 30.12 | 20:00",
-      "id": "mezrab-c87f46e4d929ba8e",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
+      "title": "Jazz op zondag feat. Una Bergin",
+      "url": "https://www.jazzengel.nl/",
+      "startDate": "2026-12-27T16:30:00.000+01:00",
+      "venue": "Café de Engelbewaarder",
+      "id": "jazzin-e6de7f6b1a0d5580",
+      "source": "jazzin",
+      "sourceName": "Jazzin' Amsterdam",
       "categories": [
-        "other"
+        "live-music",
+        "jazz"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
+      "lat": 52.3702265,
+      "lon": 4.8984411
     },
     {
-      "title": "NEW YEAR'S EVE PARTY ★ TROPICAL MEZQUERADE",
-      "url": "https://mezrab.nl/events/nye-mezquerade/",
-      "venue": "Mezrab",
-      "startDate": "2026-12-31T20:00:00",
-      "dateText": "Thu 31.12 | 20:00",
-      "id": "mezrab-58cb731c13aa3908",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
+      "title": "Janne Schra – Work out",
+      "url": "https://dekhl.nl/podium/#events",
+      "startDate": "2026-12-27T17:00:00.000+01:00",
+      "venue": "De KHL",
+      "id": "jazzin-bbbe589409a96f80",
+      "source": "jazzin",
+      "sourceName": "Jazzin' Amsterdam",
       "categories": [
-        "other"
+        "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
+      "lat": 52.3740065,
+      "lon": 4.9363092
     },
     {
-      "title": "Mezrab Friday Night Storytelling",
-      "url": "https://mezrab.nl/events/mezrab-friday-night-storytelling-2-2027-01-01/",
-      "venue": "Mezrab",
-      "startDate": "2027-01-01T20:00:00",
-      "dateText": "Fri 1.01 | 20:00",
-      "id": "mezrab-ad1e6c071a371347",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
+      "title": "Simple Music Ensemble. Festive Magic",
+      "url": "https://www.kompaszaal.nl/agenda/",
+      "startDate": "2026-12-27T18:00:00.000+01:00",
+      "venue": "Kompaszaal",
+      "price": "55",
+      "isFree": false,
+      "id": "jazzin-ca3872f3f3e4f1ba",
+      "source": "jazzin",
+      "sourceName": "Jazzin' Amsterdam",
       "categories": [
-        "other"
+        "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
+      "lat": 52.3772351,
+      "lon": 4.9400694
     },
     {
-      "title": "Mythos. Ancient tales from all around the world.",
-      "url": "https://mezrab.nl/events/mythos-ancient-tales-from-all-around-the-world-2027-01-05/",
-      "venue": "Mezrab",
-      "startDate": "2027-01-05T20:00:00",
-      "dateText": "Tue 5.01 | 20:00",
-      "id": "mezrab-0c5dbbbde1370233",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
+      "title": "Evelyn Dupuy",
+      "url": "https://www.bimhuis.nl/agenda/evelyn-dupuy/",
+      "startDate": "2026-12-27T21:00:00.000+01:00",
+      "venue": "Bimhuis",
+      "price": "13",
+      "isFree": false,
+      "id": "jazzin-37c44acc082a6d48",
+      "source": "jazzin",
+      "sourceName": "Jazzin' Amsterdam",
       "categories": [
-        "other"
+        "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
+      "lat": 52.3779694,
+      "lon": 4.9128862
     },
     {
-      "title": "Open Stage Storytelling Night",
-      "url": "https://mezrab.nl/events/open-stage-storytelling-night-2-2027-01-06/",
-      "venue": "Mezrab",
-      "startDate": "2027-01-06T20:00:00",
-      "dateText": "Wed 6.01 | 20:00",
-      "id": "mezrab-efccf27b51974f07",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
+      "title": "Mo van der Does’ Motet",
+      "url": "https://www.bimhuis.nl/agenda/mo-van-der-does-motet-3/",
+      "startDate": "2026-12-28T20:30:00.000+01:00",
+      "venue": "Bimhuis",
+      "price": "11",
+      "isFree": false,
+      "id": "jazzin-fb743e8c5060c35d",
+      "source": "jazzin",
+      "sourceName": "Jazzin' Amsterdam",
       "categories": [
-        "other"
+        "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
+      "lat": 52.3779694,
+      "lon": 4.9128862
     },
     {
-      "title": "Mezrab Friday Night Storytelling",
-      "url": "https://mezrab.nl/events/mezrab-friday-night-storytelling-2-2027-01-08/",
-      "venue": "Mezrab",
-      "startDate": "2027-01-08T20:00:00",
-      "dateText": "Fri 8.01 | 20:00",
-      "id": "mezrab-934ea2a7c68a52c6",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
+      "title": "Boi Akih Entangled & Voices of the Moluccas",
+      "url": "https://www.bimhuis.nl/agenda/boi-akih-entangled-voices-of-the-moluccas/",
+      "startDate": "2026-12-29T20:30:00.000+01:00",
+      "venue": "Bimhuis",
+      "price": "13",
+      "isFree": false,
+      "id": "jazzin-717391663f68d1d1",
+      "source": "jazzin",
+      "sourceName": "Jazzin' Amsterdam",
       "categories": [
-        "other"
+        "live-music"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
+      "lat": 52.3779694,
+      "lon": 4.9128862
+    },
+    {
+      "title": "All Ellington",
+      "url": "https://www.bimhuis.nl/agenda/all-ellington-10/",
+      "startDate": "2026-12-30T20:30:00.000+01:00",
+      "venue": "Bimhuis",
+      "price": "14",
+      "isFree": false,
+      "id": "jazzin-0c0703f4820d747d",
+      "source": "jazzin",
+      "sourceName": "Jazzin' Amsterdam",
+      "categories": [
+        "live-music"
+      ],
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
+      "lat": 52.3779694,
+      "lon": 4.9128862
+    },
+    {
+      "title": "New Year's special: live jazz dinner & drinks + DJ's",
+      "url": "https://contra.weticket.io/new-year-s-special-live-jazz-dinner-drinks-dj-s",
+      "startDate": "2026-12-31T18:00:00.000+01:00",
+      "venue": "Contra",
+      "id": "jazzin-f63c45c398c6a5af",
+      "source": "jazzin",
+      "sourceName": "Jazzin' Amsterdam",
+      "categories": [
+        "live-music",
+        "jazz"
+      ],
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
+      "lat": 52.3691458,
+      "lon": 4.8950558
+    },
+    {
+      "title": "New Years Groovers",
+      "url": "https://www.kompaszaal.nl/agenda/",
+      "startDate": "2026-12-31T19:00:00.000+01:00",
+      "venue": "Kompaszaal",
+      "price": "55",
+      "isFree": false,
+      "id": "jazzin-6d69537a17861326",
+      "source": "jazzin",
+      "sourceName": "Jazzin' Amsterdam",
+      "categories": [
+        "live-music"
+      ],
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
+      "lat": 52.3772351,
+      "lon": 4.9400694
+    },
+    {
+      "title": "Jazz Jam Session",
+      "url": "https://www.cafedepianist.nl/agenda-live-muziek/",
+      "startDate": "2026-12-31T20:30:00.000+01:00",
+      "venue": "Café de Pianist",
+      "price": "free",
+      "isFree": false,
+      "id": "jazzin-47e953cbaa2d7add",
+      "source": "jazzin",
+      "sourceName": "Jazzin' Amsterdam",
+      "categories": [
+        "live-music",
+        "jazz"
+      ],
+      "scrapedAt": "2026-11-30T07:24:45.839Z",
+      "lat": 52.3834476,
+      "lon": 4.8723709
     },
     {
       "title": "Impulse Play Plus",
@@ -7836,39 +6556,7 @@
       "categories": [
         "sex-positive"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "The Original Mezrab Comedy Night",
-      "url": "https://mezrab.nl/events/the-original-mezrab-comedy-night-32/",
-      "venue": "Mezrab",
-      "startDate": "2027-01-09T20:00:00",
-      "dateText": "Sat 9.01 | 20:00",
-      "id": "mezrab-eff52d1974da3871",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "The MezJam",
-      "url": "https://mezrab.nl/events/the-mezjam-2027-01-10/",
-      "venue": "Mezrab",
-      "startDate": "2027-01-10T20:00:00",
-      "dateText": "Sun 10.01 | 20:00",
-      "id": "mezrab-009d3f28ce08b36c",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "1F78973A-9C8A-47E8-9CFE-878E90732E47",
@@ -7885,103 +6573,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Off the Page",
-      "url": "https://mezrab.nl/events/off-the-page-2-2027-01-12/",
-      "venue": "Mezrab",
-      "startDate": "2027-01-12T20:00:00",
-      "dateText": "Tue 12.01 | 20:00",
-      "id": "mezrab-3b150674d8fbfacd",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Open Stage Storytelling Night",
-      "url": "https://mezrab.nl/events/open-stage-storytelling-night-2-2027-01-13/",
-      "venue": "Mezrab",
-      "startDate": "2027-01-13T20:00:00",
-      "dateText": "Wed 13.01 | 20:00",
-      "id": "mezrab-033749cc9b77cd47",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Mezrab at Verkadefabriek: Resistance",
-      "url": "https://mezrab.nl/events/mezrab-at-verkadefabriek-resistance/",
-      "venue": "Mezrab",
-      "startDate": "2027-01-15T20:00:00",
-      "dateText": "Fri 15.01 | 20:00",
-      "id": "mezrab-32185322c7440425",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Mezrab Friday Night Storytelling",
-      "url": "https://mezrab.nl/events/mezrab-friday-night-storytelling-2-2027-01-15/",
-      "venue": "Mezrab",
-      "startDate": "2027-01-15T20:00:00",
-      "dateText": "Fri 15.01 | 20:00",
-      "id": "mezrab-e87a4e92e1107e29",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "The ALT Mezrab Comedy Night",
-      "url": "https://mezrab.nl/events/the-alt-mezrab-comedy-night-32/",
-      "venue": "Mezrab",
-      "startDate": "2027-01-16T20:00:00",
-      "dateText": "Sat 16.01 | 20:00",
-      "id": "mezrab-8f1e8adfd2e6aa60",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Balfolk Social in de Mezrab met Thalas en Duo Pollepel",
-      "url": "https://mezrab.nl/events/balfolk-social-in-de-mezrab-met-thalas-en-duo-pollepel/",
-      "venue": "Mezrab",
-      "startDate": "2027-01-17T16:15:00",
-      "dateText": "Sun 17.01 | 16:15",
-      "id": "mezrab-0374b8169d12278f",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "AF28517C-2D6F-44C5-8B0B-296111D5498E",
@@ -7998,183 +6590,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "Samizdat: Stories from the Underground",
-      "url": "https://mezrab.nl/events/samizdat-stories-from-the-underground-2-2027-01-19/",
-      "venue": "Mezrab",
-      "startDate": "2027-01-19T20:00:00",
-      "dateText": "Tue 19.01 | 20:00",
-      "id": "mezrab-ffc1d1c9fdc5969b",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Open Stage Storytelling Night",
-      "url": "https://mezrab.nl/events/open-stage-storytelling-night-2-2027-01-20/",
-      "venue": "Mezrab",
-      "startDate": "2027-01-20T20:00:00",
-      "dateText": "Wed 20.01 | 20:00",
-      "id": "mezrab-6a9ef3a794cdb133",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Mezrab Friday Night Storytelling",
-      "url": "https://mezrab.nl/events/mezrab-friday-night-storytelling-2-2027-01-22/",
-      "venue": "Mezrab",
-      "startDate": "2027-01-22T20:00:00",
-      "dateText": "Fri 22.01 | 20:00",
-      "id": "mezrab-a7a1032fa20481d6",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Mezrab Comedy Open Mic",
-      "url": "https://mezrab.nl/events/mezrab-comedy-open-mic-2-2027-01-25/",
-      "venue": "Mezrab",
-      "startDate": "2027-01-25T20:00:00",
-      "dateText": "Mon 25.01 | 20:00",
-      "id": "mezrab-c16008a5fdb0151c",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "live-music"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Pearls on a String",
-      "url": "https://mezrab.nl/events/pearls-on-a-string-2027-01-26/",
-      "venue": "Mezrab",
-      "startDate": "2027-01-26T20:00:00",
-      "dateText": "Tue 26.01 | 20:00",
-      "id": "mezrab-f998829851326ceb",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Open Stage Storytelling Night",
-      "url": "https://mezrab.nl/events/open-stage-storytelling-night-2-2027-01-27/",
-      "venue": "Mezrab",
-      "startDate": "2027-01-27T20:00:00",
-      "dateText": "Wed 27.01 | 20:00",
-      "id": "mezrab-1aa436ea46d546db",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Mezrab Friday Night Storytelling",
-      "url": "https://mezrab.nl/events/mezrab-friday-night-storytelling-2-2027-01-29/",
-      "venue": "Mezrab",
-      "startDate": "2027-01-29T20:00:00",
-      "dateText": "Fri 29.01 | 20:00",
-      "id": "mezrab-dc82ab595ba427c5",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Mythos. Ancient tales from all around the world.",
-      "url": "https://mezrab.nl/events/mythos-ancient-tales-from-all-around-the-world-2027-02-02/",
-      "venue": "Mezrab",
-      "startDate": "2027-02-02T20:00:00",
-      "dateText": "Tue 2.02 | 20:00",
-      "id": "mezrab-556b2100b52e37e9",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Open Stage Storytelling Night",
-      "url": "https://mezrab.nl/events/open-stage-storytelling-night-2-2027-02-03/",
-      "venue": "Mezrab",
-      "startDate": "2027-02-03T20:00:00",
-      "dateText": "Wed 3.02 | 20:00",
-      "id": "mezrab-a01c3d29a01e09c7",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Basma Jabr Quartet ft Mahan Mirarab ★ Arabic Jazz ★ Magic Carpet Sessions ♫",
-      "url": "https://mezrab.nl/events/basma-jabr-quartet/",
-      "venue": "Mezrab",
-      "startDate": "2027-02-04T20:30:00",
-      "dateText": "Thu 4.02 | 20:30",
-      "id": "mezrab-7e81418ab6e93c3b",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "jazz"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Mezrab Friday Night Storytelling",
-      "url": "https://mezrab.nl/events/mezrab-friday-night-storytelling-2-2027-02-05/",
-      "venue": "Mezrab",
-      "startDate": "2027-02-05T20:00:00",
-      "dateText": "Fri 5.02 | 20:00",
-      "id": "mezrab-ef997929d138687b",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "title": "Nose Shop + RubinCarter",
@@ -8191,295 +6607,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
-    },
-    {
-      "title": "The Original Mezrab Comedy Night",
-      "url": "https://mezrab.nl/events/the-original-mezrab-comedy-night-33/",
-      "venue": "Mezrab",
-      "startDate": "2027-02-06T20:00:00",
-      "dateText": "Sat 6.02 | 20:00",
-      "id": "mezrab-4289e377b20501df",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Off the Page",
-      "url": "https://mezrab.nl/events/off-the-page-2-2027-02-09/",
-      "venue": "Mezrab",
-      "startDate": "2027-02-09T20:00:00",
-      "dateText": "Tue 9.02 | 20:00",
-      "id": "mezrab-b04ec5140eb72552",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Open Stage Storytelling Night",
-      "url": "https://mezrab.nl/events/open-stage-storytelling-night-2-2027-02-10/",
-      "venue": "Mezrab",
-      "startDate": "2027-02-10T20:00:00",
-      "dateText": "Wed 10.02 | 20:00",
-      "id": "mezrab-9c49e5ab978263d8",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Mezrab Friday Night Storytelling",
-      "url": "https://mezrab.nl/events/mezrab-friday-night-storytelling-2-2027-02-12/",
-      "venue": "Mezrab",
-      "startDate": "2027-02-12T20:00:00",
-      "dateText": "Fri 12.02 | 20:00",
-      "id": "mezrab-1c43b7204a3fa5ce",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "The MezJam",
-      "url": "https://mezrab.nl/events/the-mezjam-2027-02-14/",
-      "venue": "Mezrab",
-      "startDate": "2027-02-14T20:00:00",
-      "dateText": "Sun 14.02 | 20:00",
-      "id": "mezrab-9caa2e0f78541abf",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Samizdat: Stories from the Underground",
-      "url": "https://mezrab.nl/events/samizdat-stories-from-the-underground-2-2027-02-16/",
-      "venue": "Mezrab",
-      "startDate": "2027-02-16T20:00:00",
-      "dateText": "Tue 16.02 | 20:00",
-      "id": "mezrab-1a61e87bc9b456cc",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Open Stage Storytelling Night",
-      "url": "https://mezrab.nl/events/open-stage-storytelling-night-2-2027-02-17/",
-      "venue": "Mezrab",
-      "startDate": "2027-02-17T20:00:00",
-      "dateText": "Wed 17.02 | 20:00",
-      "id": "mezrab-e407fdd020b2bc24",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Koyaman live ★ Electro-Eastern Mediterranean Dub ★ Salón Sonoro ♫",
-      "url": "https://mezrab.nl/events/koyaman-live/",
-      "venue": "Mezrab",
-      "startDate": "2027-02-18T21:00:00",
-      "dateText": "Thu 18.02 | 21:00",
-      "id": "mezrab-6b69128ffb6a9b4e",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Mezrab Friday Night Storytelling",
-      "url": "https://mezrab.nl/events/mezrab-friday-night-storytelling-2-2027-02-19/",
-      "venue": "Mezrab",
-      "startDate": "2027-02-19T20:00:00",
-      "dateText": "Fri 19.02 | 20:00",
-      "id": "mezrab-621dbf25344f552e",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "The ALT Mezrab Comedy Night",
-      "url": "https://mezrab.nl/events/the-alt-mezrab-comedy-night-33/",
-      "venue": "Mezrab",
-      "startDate": "2027-02-20T20:00:00",
-      "dateText": "Sat 20.02 | 20:00",
-      "id": "mezrab-3f62dc96911172ff",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Mezrab Comedy Open Mic",
-      "url": "https://mezrab.nl/events/mezrab-comedy-open-mic-2-2027-02-22/",
-      "venue": "Mezrab",
-      "startDate": "2027-02-22T20:00:00",
-      "dateText": "Mon 22.02 | 20:00",
-      "id": "mezrab-eeb8de5adea0e8cc",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "live-music"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "The Original Mezrab Comedy Night",
-      "url": "https://mezrab.nl/events/the-original-mezrab-comedy-night-34/",
-      "venue": "Mezrab",
-      "startDate": "2027-03-06T20:00:00",
-      "dateText": "Sat 6.03 | 20:00",
-      "id": "mezrab-1756923abd5ecf7e",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "The MezJam",
-      "url": "https://mezrab.nl/events/the-mezjam-2027-03-14/",
-      "venue": "Mezrab",
-      "startDate": "2027-03-14T20:00:00",
-      "dateText": "Sun 14.03 | 20:00",
-      "id": "mezrab-335973729ab26a2d",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "El Búho live ★ Gypsy Box and Meraki ★ Salón Sonoro",
-      "url": "https://mezrab.nl/events/el-buho-live/",
-      "venue": "Mezrab",
-      "startDate": "2027-03-20T21:00:00",
-      "dateText": "Sat 20.03 | 21:00",
-      "id": "mezrab-b48c8edb1ab48505",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "The Original Mezrab Comedy Night",
-      "url": "https://mezrab.nl/events/the-original-mezrab-comedy-night-35/",
-      "venue": "Mezrab",
-      "startDate": "2027-04-03T20:00:00",
-      "dateText": "Sat 3.04 | 20:00",
-      "id": "mezrab-8b40f7f43c9a3b11",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "Mezrab at Verkadefabriek: Love",
-      "url": "https://mezrab.nl/events/mezrab-at-verkadefabriek-love/",
-      "venue": "Mezrab",
-      "startDate": "2027-04-09T20:00:00",
-      "dateText": "Fri 9.04 | 20:00",
-      "id": "mezrab-5aa8e61c5a283933",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "España Circo Este ★ Tangopunk Latin Ska & Cumbia ★ Salón Sonoro ♫",
-      "url": "https://mezrab.nl/events/espana-circo-este/",
-      "venue": "Mezrab",
-      "startDate": "2027-04-15T21:00:00",
-      "dateText": "Thu 15.04 | 21:00",
-      "id": "mezrab-cf7d911d16a7463c",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
-    },
-    {
-      "title": "The ALT Mezrab Comedy Night",
-      "url": "https://mezrab.nl/events/the-alt-mezrab-comedy-night-35/",
-      "venue": "Mezrab",
-      "startDate": "2027-04-17T20:00:00",
-      "dateText": "Sat 17.04 | 20:00",
-      "id": "mezrab-9584aa3462c8b53e",
-      "source": "mezrab",
-      "sourceName": "Mezrab",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z",
-      "lat": 52.3760018,
-      "lon": 4.9275854
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     },
     {
       "sourceId": "amsterdam-sculpture-biennial-artzuid",
@@ -8498,7 +6626,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-11-29T20:13:16.488Z"
+      "scrapedAt": "2026-11-30T07:24:45.839Z"
     }
   ]
 }
