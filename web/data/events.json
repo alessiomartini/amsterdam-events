@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T07:41:22.646Z",
-  "count": 730,
+  "generatedAt": "2026-12-04T20:36:12.750Z",
+  "count": 733,
   "events": [
     {
       "title": "Pink Dance's dance",
@@ -25,7 +25,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Exhibition: the ESSENCE",
@@ -48,7 +48,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.4019462,
       "lon": 4.8938542
     },
@@ -73,7 +73,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3598431,
       "lon": 4.8850395
     },
@@ -98,7 +98,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3533479,
       "lon": 4.9063152
     },
@@ -123,7 +123,7 @@
         "park-square",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Lunchconcerten in de Westerkerk",
@@ -148,7 +148,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3745473,
       "lon": 4.8839863
     },
@@ -175,7 +175,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.372005,
       "lon": 4.9149527
     },
@@ -199,7 +199,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Raad van de Raaf (6+)",
@@ -222,7 +222,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.362688,
       "lon": 4.9224397
     },
@@ -246,7 +246,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.4019462,
       "lon": 4.8938542
     },
@@ -273,7 +273,7 @@
         "park-square",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "flamingos-and-spoonbills",
@@ -289,7 +289,7 @@
         "park-square",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "melkweg-expo",
@@ -305,7 +305,7 @@
         "free-entry",
         "free-museum"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "rijksmuseum-gardens",
@@ -320,7 +320,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "lunchtime-concerts",
@@ -335,7 +335,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "vondelpark-open-air-theater",
@@ -351,7 +351,7 @@
         "park-square",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "civic-guards-gallery",
@@ -367,7 +367,7 @@
         "free-entry",
         "free-museum"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "yoga-class-in-the-park",
@@ -383,7 +383,7 @@
         "park-square",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "nemo-s-panorama-terrace",
@@ -398,7 +398,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "begijnhof",
@@ -413,7 +413,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "cross-the-ij-river-by-ferry",
@@ -428,7 +428,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "free-tour-of-amsterdam",
@@ -443,7 +443,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "free-organ-concert",
@@ -458,7 +458,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "friday-night-skate",
@@ -473,7 +473,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "amsterdam-city-archives",
@@ -488,7 +488,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "free-guided-diamond-tour",
@@ -503,7 +503,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "choral-evensong",
@@ -518,7 +518,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "free-jazz-session",
@@ -535,7 +535,7 @@
         "free-museum",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "botanic-garden-zuidas",
@@ -550,7 +550,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "musical-treat-during-lunch-break",
@@ -565,7 +565,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "andy-warhol-the-textiles",
@@ -584,7 +584,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "wish-me-well",
@@ -603,7 +603,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "fragments",
@@ -622,7 +622,7 @@
       "categories": [
         "clubbing-electronic"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716809,
       "lon": 4.8866696
     },
@@ -643,7 +643,7 @@
       "categories": [
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "echoes-of-speed",
@@ -662,7 +662,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.369659,
       "lon": 4.87083
     },
@@ -682,7 +682,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3904885,
       "lon": 4.8737264
     },
@@ -703,7 +703,7 @@
       "categories": [
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.36456,
       "lon": 4.8923905
     },
@@ -724,7 +724,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3672993,
       "lon": 4.8905683
     },
@@ -744,7 +744,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "world-press-photo-exhibition-2026",
@@ -763,7 +763,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3644876,
       "lon": 4.9075933
     },
@@ -784,7 +784,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "kho-liang-ie-mid-century-modernist",
@@ -803,7 +803,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3579003,
       "lon": 4.8798598
     },
@@ -824,7 +824,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3676412,
       "lon": 4.8848369
     },
@@ -845,7 +845,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3598431,
       "lon": 4.8850395
     },
@@ -866,7 +866,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.360094,
       "lon": 4.882086
     },
@@ -887,7 +887,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3688053,
       "lon": 4.8930549
     },
@@ -908,7 +908,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3587165,
       "lon": 4.8819619
     },
@@ -928,7 +928,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3587165,
       "lon": 4.8819619
     },
@@ -949,7 +949,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3587165,
       "lon": 4.8819619
     },
@@ -969,7 +969,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "vondelpark-open-air-theater",
@@ -986,7 +986,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "electric-tram-museum-amsterdam",
@@ -1003,7 +1003,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "ajax-amsterdam-football-club",
@@ -1020,7 +1020,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "sinterklaasavond",
@@ -1037,7 +1037,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "the-music-of-harry-potter-by-mystery-ensemble",
@@ -1054,7 +1054,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "new-year-s-eve",
@@ -1071,7 +1071,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Der fliegende Holländer",
@@ -1085,7 +1085,7 @@
       "categories": [
         "opera-ballet"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3674313,
       "lon": 4.9012206
     },
@@ -1101,7 +1101,7 @@
       "categories": [
         "opera-ballet"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3674313,
       "lon": 4.9012206
     },
@@ -1117,7 +1117,7 @@
       "categories": [
         "opera-ballet"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3674313,
       "lon": 4.9012206
     },
@@ -1133,7 +1133,7 @@
       "categories": [
         "opera-ballet"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3674313,
       "lon": 4.9012206
     },
@@ -1149,7 +1149,7 @@
       "categories": [
         "opera-ballet"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3674313,
       "lon": 4.9012206
     },
@@ -1165,7 +1165,7 @@
       "categories": [
         "opera-ballet"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3674313,
       "lon": 4.9012206
     },
@@ -1181,7 +1181,7 @@
       "categories": [
         "opera-ballet"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3674313,
       "lon": 4.9012206
     },
@@ -1199,7 +1199,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "judy-chicago-revelations",
@@ -1219,7 +1219,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3671491,
       "lon": 4.9037833
     },
@@ -1236,7 +1236,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "GREASY GURLZ",
@@ -1251,7 +1251,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "T.B.A",
@@ -1266,7 +1266,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "amsterdam-fashion-week",
@@ -1285,7 +1285,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "dutch-theatre-festival",
@@ -1304,7 +1304,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "amsterdam-fringe-festival",
@@ -1323,7 +1323,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "DIEP: season kickoff — informal get-together",
@@ -1339,7 +1339,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "amsterdam-city-swim",
@@ -1357,7 +1357,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "DIEP Seminar: PK Mohanty",
@@ -1374,7 +1374,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "open-monumentendag",
@@ -1393,7 +1393,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "jordaan-festival",
@@ -1412,7 +1412,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "DIEP Seminar: Constantino Tsallis",
@@ -1429,7 +1429,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "nadav-kander-the-edge-of-things",
@@ -1449,7 +1449,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3639884,
       "lon": 4.8932631
     },
@@ -1470,7 +1470,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "dam-tot-damloop",
@@ -1489,7 +1489,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "DIEP Seminar: Deb Panja",
@@ -1506,7 +1506,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "experimentation",
@@ -1526,7 +1526,7 @@
       "categories": [
         "clubbing-electronic"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3693692,
       "lon": 4.9012497
     },
@@ -1546,7 +1546,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "ambacht-in-beeld-festival",
@@ -1566,7 +1566,7 @@
         "park-square",
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "the-best-of-adele",
@@ -1584,7 +1584,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "One Last Time",
@@ -1598,7 +1598,7 @@
         "sex-positive",
         "clubbing-electronic"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "afrovibes-festival",
@@ -1618,7 +1618,7 @@
         "park-square",
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "flamenco-biennale",
@@ -1637,7 +1637,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "DIEP Seminar: Eric De Giuli",
@@ -1654,7 +1654,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "willem-de-kooning-at-work",
@@ -1674,7 +1674,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3598431,
       "lon": 4.8850395
     },
@@ -1694,7 +1694,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "national-museum-week",
@@ -1713,7 +1713,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "cinekid-festival",
@@ -1733,7 +1733,7 @@
         "park-square",
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "whistler-dandy-and-disruptor",
@@ -1753,7 +1753,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3583673,
       "lon": 4.88109
     },
@@ -1774,7 +1774,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "the-music-of-the-lord-of-the-rings",
@@ -1792,7 +1792,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "amsterdam-dance-event",
@@ -1811,7 +1811,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "amf-amsterdam",
@@ -1829,7 +1829,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "pan-amsterdam",
@@ -1848,7 +1848,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "the-amsterdam-storytelling-festival",
@@ -1867,7 +1867,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "museum-night",
@@ -1885,7 +1885,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "idfa",
@@ -1904,7 +1904,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "free-open-day-in-the-stedelijk",
@@ -1922,7 +1922,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "sinterklaas-arrival-parade",
@@ -1940,7 +1940,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "tribute-to-ludovico-einaudi",
@@ -1958,7 +1958,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "SUDAN FUNDRAISER",
@@ -1973,7 +1973,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "JAZZ: JLS TRIO",
@@ -1988,7 +1988,7 @@
       "categories": [
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "POEZIË AVOND",
@@ -2003,7 +2003,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "amsterdam-art-week",
@@ -2022,7 +2022,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "SKEK X SKATE CAFÉ",
@@ -2037,7 +2037,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "g10-festival",
@@ -2056,7 +2056,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "JAZZ: THÉO",
@@ -2071,7 +2071,7 @@
       "categories": [
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "affordable-art-fair-amsterdam",
@@ -2090,7 +2090,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Gevolgd, gemeten, voorspeld: vrijheid in een digitale wereld",
@@ -2105,7 +2105,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "amsterdam-light-festival",
@@ -2124,7 +2124,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Denken in het donker met Nicolas Philibert",
@@ -2139,7 +2139,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "the-spirit-of-amsterdam",
@@ -2158,7 +2158,7 @@
       "categories": [
         "clubbing-electronic"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "JAZZ: CHRISTOPHER PEREZ QUARTET",
@@ -2173,7 +2173,7 @@
       "categories": [
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "the-world-of-john-williams",
@@ -2191,7 +2191,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Toegang tot abortuszorg",
@@ -2206,7 +2206,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Who Builds the War Machine?",
@@ -2221,7 +2221,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Waar zijn de rijken als de wereld ze nodig heeft?",
@@ -2236,7 +2236,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Contentious Governance: Sub-National Governments, Activists and Contested National Policies",
@@ -2251,7 +2251,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "The Far Right and German Society From 1970 to 2000",
@@ -2266,7 +2266,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "‘Dronken van vreugde’ in de wetenschap: pionierende vrouwen",
@@ -2281,7 +2281,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "The Art of Listening",
@@ -2296,7 +2296,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "[AFF 2026] Anarchist Film Festival Amsterdam 2026",
@@ -2317,95 +2317,7 @@
         "park-square",
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
-    },
-    {
-      "title": "Good Morning Yoga - All Levels All Welcome",
-      "url": "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-04/good-morning-yoga-all-levels-all-welcome",
-      "venue": "NieuwLand",
-      "address": "Pieter Nieuwlandstraat 93, Amsterdam",
-      "startDate": "2026-12-04T07:15:00+01:00",
-      "tags": [
-        "course/workshop"
-      ],
-      "id": "radar-squat-0a9058ee92b80040",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
-    },
-    {
-      "title": "Yoga -- Level 2 & 3 (for Iyengar Yoga practitioners)",
-      "url": "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-04/yoga-level-2-3-iyengar-yoga-practitioners",
-      "venue": "NieuwLand",
-      "address": "Pieter Nieuwlandstraat 93, Amsterdam",
-      "startDate": "2026-12-04T08:30:00+01:00",
-      "tags": [
-        "course/workshop"
-      ],
-      "id": "radar-squat-75375395c139c180",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
-    },
-    {
-      "title": "Yoga ⊙",
-      "url": "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-04/yoga",
-      "venue": "NieuwLand",
-      "address": "Pieter Nieuwlandstraat 93, Amsterdam",
-      "startDate": "2026-12-04T12:00:00+01:00",
-      "endDate": "2026-12-04T13:45:00+01:00",
-      "tags": [
-        "course/workshop"
-      ],
-      "id": "radar-squat-1bc93a5209d46d06",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
-    },
-    {
-      "title": "Infocafe Bollox",
-      "url": "https://radar.squat.net/en/event/amsterdam/bollox/2026-12-04/infocafe-bollox",
-      "venue": "Infokafee Bollox",
-      "address": "Eerste Schinkelstraat 14-16, Amsterdam",
-      "startDate": "2026-12-04T14:00:00+01:00",
-      "tags": [
-        "bar/cafe",
-        "book shop/info shop/library"
-      ],
-      "id": "radar-squat-8569bdf7bf5a5130",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
-    },
-    {
-      "title": "Walk-in Paperwork Help",
-      "url": "https://radar.squat.net/en/event/amsterdam/nieuwland/2026-12-04/walk-paperwork-help",
-      "venue": "NieuwLand",
-      "address": "Pieter Nieuwlandstraat 93, Amsterdam",
-      "startDate": "2026-12-04T14:00:00+01:00",
-      "endDate": "2026-12-04T16:00:00+01:00",
-      "tags": [
-        "advice/help/office hours"
-      ],
-      "id": "radar-squat-c235e14bf7f5cac3",
-      "source": "radar-squat",
-      "sourceName": "Radar (squat.net)",
-      "categories": [
-        "other"
-      ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "[AFF 2026] Where Russia Ends + A Small Digression",
@@ -2422,7 +2334,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Jochem Braat",
@@ -2435,7 +2347,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Kerstdinershow (met Willeke Schoonewille & Joop Tertaas)",
@@ -2451,7 +2363,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Maite Hontelé & La Novia",
@@ -2466,7 +2378,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3647777,
       "lon": 4.8810734
     },
@@ -2483,7 +2395,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3647777,
       "lon": 4.8810734
     },
@@ -2498,7 +2410,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -2513,7 +2425,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3357741,
       "lon": 4.8561652
     },
@@ -2536,7 +2448,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "MKZ Eetcafé",
@@ -2555,7 +2467,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Friday Pirate Kitchen and Punk Night",
@@ -2572,7 +2484,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716913,
       "lon": 4.8892221
     },
@@ -2591,20 +2503,37 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Iván Fischer conducts Stravinsky's Firebird with the Concertgebouw Orchestra",
       "url": "https://www.concertgebouw.nl/en/concerts/45889151-ivan-fischer-conducts-stravinskys-firebird-with-the-concertgebouw-orchestra",
       "venue": "Concertgebouw – Main Hall",
       "startDate": "2026-12-04T19:15:00.000Z",
+      "price": "from €20.00",
       "id": "concertgebouw-989d5d0ce89b9965",
       "source": "concertgebouw",
       "sourceName": "Het Concertgebouw",
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
+      "lat": 52.3561982,
+      "lon": 4.8790448
+    },
+    {
+      "title": "Antoine Tamestit, James Ehnes and Friends play Brahms' String Quintet No. 2",
+      "url": "https://www.concertgebouw.nl/en/concerts/41701220-antoine-tamestit-james-ehnes-and-friends-play-brahms-string-quintet-no.-2",
+      "venue": "Concertgebouw – Recital Hall",
+      "startDate": "2026-12-04T19:15:00.000Z",
+      "price": "from €29.00",
+      "id": "concertgebouw-a25fb5e529e16258",
+      "source": "concertgebouw",
+      "sourceName": "Het Concertgebouw",
+      "categories": [
+        "classical"
+      ],
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3561982,
       "lon": 4.8790448
     },
@@ -2620,7 +2549,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Mezrab Friday Night Storytelling",
@@ -2634,7 +2563,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -2650,7 +2579,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3612779,
       "lon": 4.8967933
     },
@@ -2665,7 +2594,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Artvark – Four Fathers",
@@ -2682,7 +2611,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -2700,7 +2629,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3639551,
       "lon": 4.9384292
     },
@@ -2717,7 +2646,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3772351,
       "lon": 4.9400694
     },
@@ -2737,7 +2666,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "[AFF 2026] Up Against the Wall Motherfuckers! + Breaking the Spell",
@@ -2754,7 +2683,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "KABRA | Acupuncture & Cupping",
@@ -2771,7 +2700,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "[AFF 2026] Xala",
@@ -2788,7 +2717,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Open Library Day",
@@ -2806,7 +2735,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3601403,
       "lon": 4.8656923
     },
@@ -2815,13 +2744,14 @@
       "url": "https://www.concertgebouw.nl/en/concerts/45743783-choral-concert-schnittke-and-his-contemporaries",
       "venue": "Concertgebouw – Main Hall",
       "startDate": "2026-12-05T13:15:00.000Z",
+      "price": "from €29.00",
       "id": "concertgebouw-2e0344d4c7e45cfe",
       "source": "concertgebouw",
       "sourceName": "Het Concertgebouw",
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3561982,
       "lon": 4.8790448
     },
@@ -2838,7 +2768,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -2858,7 +2788,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.4019931,
       "lon": 4.9323589
     },
@@ -2878,7 +2808,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Anarchistische Bibliotheek Amsterdam / Anarchist Library Amsterdam",
@@ -2897,7 +2827,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "[AFF 2026] Love and Revolution (L'Amour et la Révolution)",
@@ -2914,7 +2844,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Fermenting Resistance",
@@ -2931,7 +2861,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "description": "During this encounter we will explore how fermentation can help us imagine and practice different ways of relating and organizing our communities. We will also reflect on the importance of...",
       "imageUrl": "https://plantagedok.nl/wp-content/uploads/2026/11/2026-12-05_fermenting_resistance.jpeg"
     },
@@ -2955,7 +2885,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Wekelijkse flitsacties tegen sloop en verkoop sociale huurwoningen (2026)",
@@ -2972,7 +2902,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3730796,
       "lon": 4.8924534
     },
@@ -2991,7 +2921,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Leo Bouwmeester",
@@ -3004,7 +2934,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Eddy Nielsen",
@@ -3017,7 +2947,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3357741,
       "lon": 4.8561652
     },
@@ -3038,20 +2968,21 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "12th Annual Chanukah Concert – Freedom!",
       "url": "https://www.concertgebouw.nl/en/concerts/46013085-12th-annual-chanukah-concert---freedom",
       "venue": "Concertgebouw – Main Hall",
       "startDate": "2026-12-05T19:30:00.000Z",
+      "price": "from €25.00",
       "id": "concertgebouw-00649ca8c39e2070",
       "source": "concertgebouw",
       "sourceName": "Het Concertgebouw",
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3561982,
       "lon": 4.8790448
     },
@@ -3070,7 +3001,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "The Original Mezrab Comedy Night",
@@ -3084,7 +3015,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -3099,7 +3030,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -3114,7 +3045,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "MOSH AGAINST THE MACHINE",
@@ -3132,7 +3063,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Dave Douglas Quartet – Four Freedoms",
@@ -3149,7 +3080,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -3168,20 +3099,21 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Mahler 4 with Karina Canellakis",
       "url": "https://www.concertgebouw.nl/en/concerts/37899484-mahler-4-with-karina-canellakis",
       "venue": "Concertgebouw – Main Hall",
       "startDate": "2026-12-06T10:00:00.000Z",
+      "price": "from €21.00",
       "id": "concertgebouw-4909e9878b4fe09f",
       "source": "concertgebouw",
       "sourceName": "Het Concertgebouw",
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3561982,
       "lon": 4.8790448
     },
@@ -3204,7 +3136,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "[AFF 2026] Tonratun",
@@ -3221,7 +3153,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "KNOCCII & QNOCCII: basics class of Anti-authoritarian martial arts and self defence",
@@ -3239,7 +3171,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.354338,
       "lon": 4.8553367
     },
@@ -3258,7 +3190,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Vlaggen voor Palestina - Oost",
@@ -3276,7 +3208,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "❄️Krakenburg Winter Market❄️",
@@ -3297,7 +3229,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Bunker Chess Club",
@@ -3315,7 +3247,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Thelonious Monk op klarinet - Michael speelt Monk",
@@ -3330,7 +3262,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3698193,
       "lon": 4.9030343
     },
@@ -3347,7 +3279,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -3364,7 +3296,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "OSCAM Kinderdag Festival • Merdeka!",
@@ -3378,7 +3310,7 @@
         "live-music",
         "park-square"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Something about Sanna bigband",
@@ -3393,7 +3325,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.4018227,
       "lon": 4.9163471
     },
@@ -3411,7 +3343,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716857,
       "lon": 4.8832208
     },
@@ -3427,7 +3359,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Omer Govreen",
@@ -3440,7 +3372,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Zine nites gathering - sharing the zines we love",
@@ -3459,7 +3391,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Jazz op zondag feat. Sophie Hassfurther",
@@ -3473,9 +3405,26 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3702265,
       "lon": 4.8984411
+    },
+    {
+      "title": "Finissage",
+      "url": "https://zaal100.nl/event/06-12-2026-finissage-mmpc/",
+      "startDate": "2026-12-06T17:30:00.000+01:00",
+      "venue": "Zaal 100",
+      "price": "free",
+      "isFree": false,
+      "id": "jazzin-3659628778ff3508",
+      "source": "jazzin",
+      "sourceName": "Jazzin' Amsterdam",
+      "categories": [
+        "live-music"
+      ],
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
+      "lat": 52.3830202,
+      "lon": 4.8780599
     },
     {
       "title": "KRAZY HEAVY BAG WORKOUT",
@@ -3488,7 +3437,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716806,
       "lon": 4.9090084
     },
@@ -3497,18 +3446,19 @@
       "url": "https://www.concertgebouw.nl/en/concerts/38466034-christmas-with-john-holiday-and-amsterdam-sinfonietta",
       "venue": "Concertgebouw – Main Hall",
       "startDate": "2026-12-06T19:15:00.000Z",
+      "price": "from €25.00",
       "id": "concertgebouw-d0bb62536f66cef9",
       "source": "concertgebouw",
       "sourceName": "Het Concertgebouw",
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3561982,
       "lon": 4.8790448
     },
     {
-      "title": "Dinner concert with Pedro Mendes",
+      "title": "Sunday jazz Dinner concert with Pedro Mendes",
       "url": "https://contra.weticket.io/dinner-concert-with-pedro-mendes",
       "startDate": "2026-12-06T19:30:00.000+01:00",
       "venue": "Contra",
@@ -3516,9 +3466,10 @@
       "source": "jazzin",
       "sourceName": "Jazzin' Amsterdam",
       "categories": [
-        "live-music"
+        "live-music",
+        "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -3539,7 +3490,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "TEMPERATURA w/ Iakovos Pavlopoulos, Wytze Minne de Swart, Ivo Bol, Marc Nukoop, Jasna Veličković, Fani Konstantinidou",
@@ -3554,7 +3505,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Pretty Ontregeld: Findom (London) + Blanco Teta (Buenos Aires)",
@@ -3570,7 +3521,7 @@
         "live-music",
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "address": "Amstelveenseweg 134, Amsterdam",
       "lat": 52.354338,
       "lon": 4.8553367
@@ -3590,7 +3541,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Salvador Sobral",
@@ -3606,7 +3557,7 @@
         "live-music",
         "classical"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3556688,
       "lon": 4.8796756
     },
@@ -3625,7 +3576,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -3645,7 +3596,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "KABRA | Herbal treatment & massage",
@@ -3662,7 +3613,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "MKZ Studycafé",
@@ -3681,7 +3632,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "We are back!:Good Yoga",
@@ -3694,7 +3645,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716806,
       "lon": 4.9090084
     },
@@ -3717,7 +3668,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Lutsa Horvath + Catself",
@@ -3732,7 +3683,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -3751,7 +3702,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Mark Beebe",
@@ -3764,7 +3715,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.4013744,
       "lon": 4.8951228
     },
@@ -3784,7 +3735,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3769262,
       "lon": 4.894338
     },
@@ -3801,7 +3752,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Anarchist Repair Cafe & end of 10",
@@ -3816,20 +3767,21 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "John Eliot Gardiner conducts the Constellation Choir & Ensemble",
       "url": "https://www.concertgebouw.nl/en/concerts/38255293-john-eliot-gardiner-conducts-the-constellation-choir-ensemble",
       "venue": "Concertgebouw – Main Hall",
       "startDate": "2026-12-07T19:15:00.000Z",
+      "price": "from €39.00",
       "id": "concertgebouw-111ec65361763fcb",
       "source": "concertgebouw",
       "sourceName": "Het Concertgebouw",
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3561982,
       "lon": 4.8790448
     },
@@ -3838,13 +3790,14 @@
       "url": "https://www.concertgebouw.nl/en/concerts/43931231-scherpdenkers-brankele-frank-dutch-spoken",
       "venue": "Concertgebouw – Recital Hall",
       "startDate": "2026-12-07T19:15:00.000Z",
+      "price": "from €29.00",
       "id": "concertgebouw-2b3c068f61b9f1fc",
       "source": "concertgebouw",
       "sourceName": "Het Concertgebouw",
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3561982,
       "lon": 4.8790448
     },
@@ -3863,7 +3816,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Persian language storytelling night",
@@ -3877,7 +3830,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -3894,7 +3847,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3698193,
       "lon": 4.9030343
     },
@@ -3911,7 +3864,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "🎬 Dyke March x Filmhuis Cavia present Reel Dykes #1: The Activist Screening",
@@ -3933,7 +3886,7 @@
         "demonstration",
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "ZACH ROWDEN (US) + ELI WENDLER (US) + URALL (BE) & MAJ RACHEL",
@@ -3951,7 +3904,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.354338,
       "lon": 4.8553367
     },
@@ -3970,20 +3923,21 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Baby Concert (0-18 months)",
-      "url": "https://www.concertgebouw.nl/en/concerts/44728370-baby-concert-0-18-months",
+      "url": "https://www.concertgebouw.nl/en/concerts/44728368-baby-concert-0-18-months",
       "venue": "Concertgebouw – Choir Hall",
-      "startDate": "2026-12-08T10:30:00.000Z",
-      "id": "concertgebouw-27c5da8c8e57ae2b",
+      "startDate": "2026-12-08T08:30:00.000Z",
+      "price": "from €24.00",
+      "id": "concertgebouw-ea18864c200d5162",
       "source": "concertgebouw",
       "sourceName": "Het Concertgebouw",
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3561982,
       "lon": 4.8790448
     },
@@ -4002,7 +3956,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Yoga -- Special Class (chronic issues, injuries, etc.)",
@@ -4019,7 +3973,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "XR Community Nights including Dinner",
@@ -4036,7 +3990,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Vegan Voku and Free Market",
@@ -4056,7 +4010,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "menSEN Circle",
@@ -4073,7 +4027,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "CvA Big Band o.l.v. Ilja Reijngoud met Ella Zirina",
@@ -4086,7 +4040,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Bilal",
@@ -4101,7 +4055,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3647777,
       "lon": 4.8810734
     },
@@ -4117,7 +4071,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Kraakspreekuur Oost",
@@ -4136,20 +4090,21 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Cecilia Bartoli: Celestial Harmonies – Music from Heaven and Earth",
       "url": "https://www.concertgebouw.nl/en/concerts/43714214-cecilia-bartoli-celestial-harmonies---music-from-heaven-and-earth",
       "venue": "Concertgebouw – Main Hall",
       "startDate": "2026-12-08T19:15:00.000Z",
+      "price": "from €55.00",
       "id": "concertgebouw-773bce0938c17d49",
       "source": "concertgebouw",
       "sourceName": "Het Concertgebouw",
       "categories": [
         "classical"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3561982,
       "lon": 4.8790448
     },
@@ -4166,7 +4121,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3772351,
       "lon": 4.9400694
     },
@@ -4182,7 +4137,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -4199,7 +4154,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3698193,
       "lon": 4.9030343
     },
@@ -4216,7 +4171,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3713859,
       "lon": 4.8946432
     },
@@ -4233,7 +4188,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Comedy in het Nederlands",
@@ -4255,7 +4210,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Jazzcafé!",
@@ -4270,7 +4225,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -4289,7 +4244,7 @@
         "jazz",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3531732,
       "lon": 4.9318944
     },
@@ -4308,9 +4263,24 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
+    },
+    {
+      "title": "Free Lunchtime Concert: Public Rehearsal Concertgebouw Orchestra",
+      "url": "https://www.concertgebouw.nl/en/concerts/46022645-free-lunchtime-concert-public-rehearsal-concertgebouw-orchestra",
+      "venue": "Concertgebouw – Main Hall",
+      "startDate": "2026-12-09T11:30:00.000Z",
+      "id": "concertgebouw-2f945acf9fc6bbb2",
+      "source": "concertgebouw",
+      "sourceName": "Het Concertgebouw",
+      "categories": [
+        "classical"
+      ],
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
+      "lat": 52.3561982,
+      "lon": 4.8790448
     },
     {
       "title": "Lunch at Café Gilde",
@@ -4329,7 +4299,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3601403,
       "lon": 4.8656923
     },
@@ -4349,7 +4319,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Dutch Language Exchange Class",
@@ -4367,7 +4337,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Vlaggen voor Palestina - West",
@@ -4385,7 +4355,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Early Wednesday @ MKZ",
@@ -4404,7 +4374,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Restaurant: Yayang",
@@ -4419,7 +4389,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -4438,7 +4408,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "KRAZY HEAVY BAG WORKOUT",
@@ -4451,7 +4421,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716806,
       "lon": 4.9090084
     },
@@ -4471,7 +4441,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Tech Workers Coalition Public Gathering",
@@ -4485,7 +4455,23 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
+    },
+    {
+      "title": "Opus13 plays Schubert’s ‘Death and the Maiden’",
+      "url": "https://www.concertgebouw.nl/en/concerts/37401728-opus13-plays-schuberts-death-and-the-maiden",
+      "venue": "Concertgebouw – Recital Hall",
+      "startDate": "2026-12-09T19:15:00.000Z",
+      "price": "from €29.00",
+      "id": "concertgebouw-19921fd2855c02d8",
+      "source": "concertgebouw",
+      "sourceName": "Het Concertgebouw",
+      "categories": [
+        "classical"
+      ],
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
+      "lat": 52.3561982,
+      "lon": 4.8790448
     },
     {
       "title": "Hackerspace Social Evening",
@@ -4502,7 +4488,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.34557,
       "lon": 4.8264646
     },
@@ -4523,7 +4509,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716913,
       "lon": 4.8892221
     },
@@ -4539,7 +4525,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -4558,7 +4544,7 @@
         "jazz",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3742031,
       "lon": 4.8776939
     },
@@ -4575,7 +4561,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -4592,7 +4578,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "🎶Verzet Per Couplet: Strijdliederenkoor / Protest Song Choir 🎶",
@@ -4609,7 +4595,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Signals Into the Ether",
@@ -4627,7 +4613,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "COMMUNITY DRiNKS: SCREENING DOCCii (2026, EN)",
@@ -4645,7 +4631,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.354338,
       "lon": 4.8553367
     },
@@ -4661,7 +4647,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "KABRA | Acupuncture & Cupping",
@@ -4678,7 +4664,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Er is weer Good Yoga!",
@@ -4691,7 +4677,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716806,
       "lon": 4.9090084
     },
@@ -4712,7 +4698,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3601403,
       "lon": 4.8656923
     },
@@ -4732,7 +4718,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Multilingual Anarchist Distro",
@@ -4754,7 +4740,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "International Cultural Relations – Mission (Im)Possible?",
@@ -4769,7 +4755,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Restaurant: Sisi & Sevgi koken",
@@ -4784,7 +4770,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -4808,7 +4794,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Dok Night – benefit dinner for Gaza",
@@ -4825,7 +4811,7 @@
         "live-music",
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Book Launch: Abolish Abortion Borders",
@@ -4844,7 +4830,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3601403,
       "lon": 4.8656923
     },
@@ -4865,7 +4851,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Voku against Fortress Europe",
@@ -4882,7 +4868,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Weekly zine readings in the Anarchist Library (Every Thursday at 19:00)",
@@ -4903,7 +4889,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "AAAH!!! Anarchist Action Assistance Hour",
@@ -4918,7 +4904,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716913,
       "lon": 4.8892221
     },
@@ -4934,7 +4920,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -4953,7 +4939,7 @@
         "jazz",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3537525,
       "lon": 4.9117913
     },
@@ -4971,7 +4957,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3537525,
       "lon": 4.9117913
     },
@@ -4988,7 +4974,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -5005,7 +4991,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "TAKKEHERRIE - Sonny and the jets",
@@ -5024,7 +5010,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Jazz Jam Session",
@@ -5040,7 +5026,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3834476,
       "lon": 4.8723709
     },
@@ -5059,7 +5045,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -5076,7 +5062,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "🎬 Sprouts Film Festival x Filmhuis Cavia: Clearcut (1991) + This Is Not Your Garden (2025)",
@@ -5094,7 +5080,7 @@
         "park-square",
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "FC KRAAK BARNIGHT",
@@ -5114,7 +5100,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Good Morning Yoga - All Levels All Welcome",
@@ -5131,7 +5117,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Yoga -- Level 2 & 3 (for Iyengar Yoga practitioners)",
@@ -5148,7 +5134,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Yoga ⊙",
@@ -5166,7 +5152,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Lunch at Café Gilde",
@@ -5185,7 +5171,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3601403,
       "lon": 4.8656923
     },
@@ -5205,7 +5191,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Hyperscale: Book Launch with Paris Marx",
@@ -5220,7 +5206,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Dinner at Café Gilde",
@@ -5239,7 +5225,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3601403,
       "lon": 4.8656923
     },
@@ -5254,7 +5240,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Turkish Stand-Up Comedy & Dinner",
@@ -5269,7 +5255,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -5289,7 +5275,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3601403,
       "lon": 4.8656923
     },
@@ -5312,7 +5298,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "MKZ Eetcafé",
@@ -5331,7 +5317,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Friday Pirate Kitchen and Punk Night",
@@ -5348,7 +5334,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716913,
       "lon": 4.8892221
     },
@@ -5365,7 +5351,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -5387,7 +5373,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Mezrab Friday Night Storytelling",
@@ -5401,7 +5387,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -5416,7 +5402,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -5431,7 +5417,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Beautiful Noise",
@@ -5449,7 +5435,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "SPIRITUAL LAW (DE) + SNUTLICKERS (SE) + ANGSTMÄLER + GIF (DE)",
@@ -5467,7 +5453,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.354338,
       "lon": 4.8553367
     },
@@ -5485,7 +5471,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3834476,
       "lon": 4.8723709
     },
@@ -5504,7 +5490,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -5521,7 +5507,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "🎬 The Color Wheel (2011)",
@@ -5538,7 +5524,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Friday Session",
@@ -5554,7 +5540,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3639551,
       "lon": 4.9384292
     },
@@ -5571,7 +5557,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3772351,
       "lon": 4.9400694
     },
@@ -5588,7 +5574,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Aman molli: Practice of east Mediterranean Music",
@@ -5606,7 +5592,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "International(e) Polyborrel Amsterdam",
@@ -5622,7 +5608,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3730796,
       "lon": 4.8924534
     },
@@ -5642,7 +5628,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "the-nutcracker-and-the-mouse-king",
@@ -5661,7 +5647,7 @@
       "categories": [
         "opera-ballet"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "KABRA | Acupuncture & Cupping",
@@ -5678,7 +5664,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Klassiek en 12 Hours of Music",
@@ -5691,7 +5677,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Lunch at Café Gilde",
@@ -5710,7 +5696,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3601403,
       "lon": 4.8656923
     },
@@ -5727,7 +5713,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Vlaggen voor Palestina - Noord",
@@ -5745,7 +5731,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.4019931,
       "lon": 4.9323589
     },
@@ -5765,7 +5751,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Anarchistische Bibliotheek Amsterdam / Anarchist Library Amsterdam",
@@ -5784,7 +5770,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Happily Ever After – Ground(ing) continues",
@@ -5813,7 +5799,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Trio Robert Vermeulen",
@@ -5826,7 +5812,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3755725,
       "lon": 4.9007878
     },
@@ -5845,7 +5831,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3730796,
       "lon": 4.8924534
     },
@@ -5866,7 +5852,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3601403,
       "lon": 4.8656923
     },
@@ -5886,7 +5872,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.354338,
       "lon": 4.8553367
     },
@@ -5901,7 +5887,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Grégoire Kieffer",
@@ -5914,7 +5900,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3357741,
       "lon": 4.8561652
     },
@@ -5935,7 +5921,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "BANDS: HOLOCAUSTS - AKRABUT benefit for \"abolish borders collective\" Ceuta",
@@ -5953,7 +5939,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716913,
       "lon": 4.8892221
     },
@@ -5973,7 +5959,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "SHAKE-OUT Party: LIVE: Change The Mood!",
@@ -5986,7 +5972,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.374158,
       "lon": 4.8726931
     },
@@ -6001,7 +5987,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -6016,7 +6002,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "🎬 Cavia in Concert: 'The Cabinet of Dr. Caligari' with live score by Bjørk Semey, Carlos Ayuso and Marcus Wärnheim 🎶 (at Nassaukerk)",
@@ -6034,7 +6020,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3826878,
       "lon": 4.8770408
     },
@@ -6050,7 +6036,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -6069,7 +6055,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -6086,7 +6072,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Samuel Kiel et al.",
@@ -6101,7 +6087,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3718403,
       "lon": 4.9318027
     },
@@ -6123,7 +6109,7 @@
         "park-square",
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "QNOCCII training - queer & women autonomous (kick)boxing",
@@ -6141,7 +6127,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.354338,
       "lon": 4.8553367
     },
@@ -6156,7 +6142,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -6173,7 +6159,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -6193,7 +6179,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.354338,
       "lon": 4.8553367
     },
@@ -6208,7 +6194,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -6228,7 +6214,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "All Crafts Are Beautiful",
@@ -6247,7 +6233,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Gel Sunday Extra",
@@ -6262,7 +6248,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3772351,
       "lon": 4.9400694
     },
@@ -6282,7 +6268,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Concert Deborah Carter Quintet",
@@ -6298,7 +6284,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Amstel Big Band",
@@ -6314,7 +6300,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Bubbling Blue Notes | Bubbling Blue Notes Live Jazz",
@@ -6330,7 +6316,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Kristalhelder",
@@ -6345,7 +6331,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -6361,7 +6347,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -6378,7 +6364,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3834476,
       "lon": 4.8723709
     },
@@ -6396,7 +6382,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3671973,
       "lon": 4.8828153
     },
@@ -6413,7 +6399,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "The Ironic Curtain Comedy Club",
@@ -6436,7 +6422,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Brazilian Social Event",
@@ -6456,7 +6442,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Jazz op zondag feat. Claudio jr de Rosa",
@@ -6470,7 +6456,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3702265,
       "lon": 4.8984411
     },
@@ -6488,7 +6474,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Soldiers of Love",
@@ -6501,7 +6487,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3740065,
       "lon": 4.9363092
     },
@@ -6516,7 +6502,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716806,
       "lon": 4.9090084
     },
@@ -6531,7 +6517,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -6547,7 +6533,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -6564,7 +6550,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -6579,7 +6565,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3837067,
       "lon": 4.9049297
     },
@@ -6598,7 +6584,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -6616,7 +6602,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "🎬 Three by Atom Egoyan: Calendar (1993)",
@@ -6633,7 +6619,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "KABRA | Herbal treatment & massage",
@@ -6650,7 +6636,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Amsterdam Street Medics",
@@ -6664,7 +6650,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716913,
       "lon": 4.8892221
     },
@@ -6685,7 +6671,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "We are back!:Good Yoga",
@@ -6698,7 +6684,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716806,
       "lon": 4.9090084
     },
@@ -6721,7 +6707,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Arte Feticeira",
@@ -6736,7 +6722,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -6755,7 +6741,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Voku for Vrankrijk's roof renovation",
@@ -6772,7 +6758,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "BPW Woonspreekuur",
@@ -6790,7 +6776,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3769262,
       "lon": 4.894338
     },
@@ -6807,7 +6793,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Yoga -- Level 2 & 3 (for Iyengar Yoga practitioners)",
@@ -6824,7 +6810,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Storytelling Solo: Ben Haggerty, the Grateful & the dead",
@@ -6838,7 +6824,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -6855,7 +6841,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3556688,
       "lon": 4.8796756
     },
@@ -6870,7 +6856,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.37579,
       "lon": 4.9100473
     },
@@ -6889,7 +6875,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "5690B152-91A3-4E38-8532-6B36250B2202",
@@ -6906,7 +6892,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Yoga -- Special Class (chronic issues, injuries, etc.)",
@@ -6923,7 +6909,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "ABC Community  Bike Repair",
@@ -6938,7 +6924,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716913,
       "lon": 4.8892221
     },
@@ -6960,7 +6946,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Molli's Mixed Media Mashup - Ocean Nights",
@@ -6974,7 +6960,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Kraakspreekuur Oost",
@@ -6993,7 +6979,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Sparekey Christmas Special Jazz Session feat Laura Dooge",
@@ -7010,7 +6996,7 @@
         "jazz",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Samizdat: Stories from the Underground",
@@ -7024,7 +7010,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -7043,7 +7029,7 @@
         "jazz",
         "classical"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3556688,
       "lon": 4.8796756
     },
@@ -7060,7 +7046,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -7079,7 +7065,7 @@
         "jazz",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3531732,
       "lon": 4.9318944
     },
@@ -7098,7 +7084,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -7119,7 +7105,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3601403,
       "lon": 4.8656923
     },
@@ -7139,7 +7125,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Arab Spring class",
@@ -7157,7 +7143,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Vlaggen voor Palestina - West",
@@ -7175,7 +7161,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Early Wednesday @ MKZ",
@@ -7194,7 +7180,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Restaurant: Yayang",
@@ -7209,7 +7195,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -7228,7 +7214,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "KRAZY HEAVY BAG WORKOUT",
@@ -7241,7 +7227,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716806,
       "lon": 4.9090084
     },
@@ -7256,7 +7242,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Miles (2026)",
@@ -7271,7 +7257,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3647777,
       "lon": 4.8810734
     },
@@ -7291,7 +7277,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Zine nites Amsterdam - come make zines!",
@@ -7309,7 +7295,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Poly Stories | Poly Holiday Seasons",
@@ -7325,7 +7311,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3730796,
       "lon": 4.8924534
     },
@@ -7344,7 +7330,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.34557,
       "lon": 4.8264646
     },
@@ -7364,7 +7350,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716913,
       "lon": 4.8892221
     },
@@ -7380,7 +7366,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -7399,7 +7385,7 @@
         "jazz",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3742031,
       "lon": 4.8776939
     },
@@ -7415,7 +7401,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "world-christmas-circus",
@@ -7434,7 +7420,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "KABRA | Acupuncture & Cupping",
@@ -7451,7 +7437,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Er is weer Good Yoga!",
@@ -7464,7 +7450,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716806,
       "lon": 4.9090084
     },
@@ -7485,7 +7471,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3601403,
       "lon": 4.8656923
     },
@@ -7505,7 +7491,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Multilingual Anarchist Distro",
@@ -7527,7 +7513,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Restaurant: Sisi & Sevgi koken",
@@ -7542,7 +7528,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -7566,7 +7552,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Dok Night – SYMBIOPSYCHOTAXICINEMA presented by Jeffrey Babcock",
@@ -7583,7 +7569,7 @@
         "live-music",
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Simple Music Ensemble. Harry Potter",
@@ -7598,7 +7584,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3772351,
       "lon": 4.9400694
     },
@@ -7619,7 +7605,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Weekly zine readings in the Anarchist Library (Every Thursday at 19:00)",
@@ -7640,7 +7626,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Voku in Solidarity with the Eleonas Four: Support the Appeal!",
@@ -7659,7 +7645,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "AAAH!!! Anarchist Action Assistance Hour",
@@ -7674,7 +7660,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716913,
       "lon": 4.8892221
     },
@@ -7692,7 +7678,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3852252,
       "lon": 4.9236797
     },
@@ -7711,7 +7697,7 @@
         "jazz",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3537525,
       "lon": 4.9117913
     },
@@ -7730,7 +7716,7 @@
         "jazz",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Oktopedians",
@@ -7745,7 +7731,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -7760,7 +7746,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -7775,7 +7761,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Chaos Amsterdam",
@@ -7795,7 +7781,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "TAKKEHERRIE - Raar Paard (free form night!)",
@@ -7814,7 +7800,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Jazz Jam Session",
@@ -7830,7 +7816,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3834476,
       "lon": 4.8723709
     },
@@ -7849,7 +7835,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -7866,7 +7852,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -7882,7 +7868,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -7899,7 +7885,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -7921,7 +7907,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Good Morning Yoga - All Levels All Welcome",
@@ -7938,7 +7924,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Yoga -- Level 2 & 3 (for Iyengar Yoga practitioners)",
@@ -7955,7 +7941,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Yoga ⊙",
@@ -7973,7 +7959,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Lunch at Café Gilde",
@@ -7992,7 +7978,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3601403,
       "lon": 4.8656923
     },
@@ -8012,7 +7998,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Walk-in Paperwork Help",
@@ -8030,7 +8016,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Vrijdag Jazz",
@@ -8044,7 +8030,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3399339,
       "lon": 4.9432748
     },
@@ -8062,7 +8048,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Dinner at Café Gilde",
@@ -8081,7 +8067,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3601403,
       "lon": 4.8656923
     },
@@ -8098,7 +8084,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -8113,7 +8099,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Neighbourhood Christmas Dinner + Free Dance Class + Live Music Party",
@@ -8128,7 +8114,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3772351,
       "lon": 4.9400694
     },
@@ -8151,7 +8137,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "MKZ Eetcafé",
@@ -8170,7 +8156,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Friday Pirate Kitchen and Punk Night",
@@ -8187,7 +8173,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716913,
       "lon": 4.8892221
     },
@@ -8203,7 +8189,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -8221,7 +8207,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3723138,
       "lon": 4.8811439
     },
@@ -8239,7 +8225,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.378619,
       "lon": 4.8836352
     },
@@ -8254,7 +8240,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -8269,7 +8255,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Sam Newbould Quintet",
@@ -8286,7 +8272,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -8305,7 +8291,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Friday Session",
@@ -8321,7 +8307,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3639551,
       "lon": 4.9384292
     },
@@ -8341,7 +8327,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Poly Kerstdiner Amsterdam",
@@ -8357,7 +8343,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3730796,
       "lon": 4.8924534
     },
@@ -8376,7 +8362,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Lunch at Café Gilde",
@@ -8395,7 +8381,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3601403,
       "lon": 4.8656923
     },
@@ -8415,7 +8401,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3601403,
       "lon": 4.8656923
     },
@@ -8435,7 +8421,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.4019931,
       "lon": 4.9323589
     },
@@ -8455,7 +8441,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Anarchistische Bibliotheek Amsterdam / Anarchist Library Amsterdam",
@@ -8474,7 +8460,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "DJAM combo optredens & jamsessie",
@@ -8489,7 +8475,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -8504,7 +8490,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3755725,
       "lon": 4.9007878
     },
@@ -8523,7 +8509,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3730796,
       "lon": 4.8924534
     },
@@ -8544,7 +8530,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3601403,
       "lon": 4.8656923
     },
@@ -8559,7 +8545,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Theo Naishtat",
@@ -8572,7 +8558,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3357741,
       "lon": 4.8561652
     },
@@ -8593,7 +8579,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Dutch Jazz Competition",
@@ -8610,7 +8596,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -8627,7 +8613,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -8643,7 +8629,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -8660,7 +8646,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.4090285,
       "lon": 4.9089177
     },
@@ -8675,7 +8661,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.374158,
       "lon": 4.8726931
     },
@@ -8690,7 +8676,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -8710,7 +8696,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.354338,
       "lon": 4.8553367
     },
@@ -8727,7 +8713,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3755725,
       "lon": 4.9007878
     },
@@ -8744,7 +8730,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3772351,
       "lon": 4.9400694
     },
@@ -8764,7 +8750,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.354338,
       "lon": 4.8553367
     },
@@ -8784,7 +8770,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.354338,
       "lon": 4.8553367
     },
@@ -8801,7 +8787,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3830202,
       "lon": 4.8780599
     },
@@ -8821,7 +8807,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Van Eijck / Brinkmann / Vespestad",
@@ -8838,7 +8824,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -8858,7 +8844,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Mambo Choc + Sorrindo",
@@ -8871,7 +8857,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "L’Orchestre Jean LeJeune",
@@ -8887,7 +8873,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716857,
       "lon": 4.8832208
     },
@@ -8903,7 +8889,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -8919,7 +8905,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3702265,
       "lon": 4.8984411
     },
@@ -8936,7 +8922,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3834476,
       "lon": 4.8723709
     },
@@ -8951,7 +8937,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -8966,7 +8952,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716806,
       "lon": 4.9090084
     },
@@ -8981,7 +8967,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Nutty Anita's presents The Amsterdam Magic Show",
@@ -9004,7 +8990,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.374158,
       "lon": 4.8726931
     },
@@ -9023,7 +9009,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "The Preacher Men",
@@ -9040,7 +9026,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -9059,7 +9045,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Amsterdam Street Medics",
@@ -9073,7 +9059,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716913,
       "lon": 4.8892221
     },
@@ -9088,7 +9074,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716806,
       "lon": 4.9090084
     },
@@ -9111,7 +9097,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "🎬 Dag van de Korte Film: Europees Kinderprogramma (4+) – Daar zit muziek in!",
@@ -9129,7 +9115,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Yoga --  All Levels All Welcome",
@@ -9146,7 +9132,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "BPW Woonspreekuur",
@@ -9164,7 +9150,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3769262,
       "lon": 4.894338
     },
@@ -9183,7 +9169,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Sonic Catoptric // Playing the Solstice - Twee improviserende groepen luiden de langste nacht van het jaar in",
@@ -9198,7 +9184,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3698193,
       "lon": 4.9030343
     },
@@ -9217,7 +9203,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "An Absurdist Intergalactic Night: Maartje Wortel, Diane Mahín, Lukraak & Freejazz Bingo",
@@ -9234,7 +9220,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -9253,7 +9239,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Yoga -- Special Class (chronic issues, injuries, etc.)",
@@ -9270,7 +9256,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Vegan Voku and Free Market",
@@ -9290,7 +9276,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Molli's Mixed Media Mashup - Open Craft Space",
@@ -9304,7 +9290,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Kraakspreekuur Oost",
@@ -9323,7 +9309,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Pearls on a String",
@@ -9337,7 +9323,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -9354,7 +9340,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Tuesday jazz with Sofia von Trapp vocals  en Thijs van den Geest (trumpet)",
@@ -9371,7 +9357,7 @@
         "jazz",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3531732,
       "lon": 4.9318944
     },
@@ -9392,7 +9378,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3601403,
       "lon": 4.8656923
     },
@@ -9412,7 +9398,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Dutch Language Exchange Class",
@@ -9430,7 +9416,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Vlaggen voor Palestina - West",
@@ -9448,7 +9434,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Early Wednesday @ MKZ",
@@ -9467,7 +9453,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "🎬 Dag van de Korte Film: Nederlands Kinderprogramma (7+)",
@@ -9485,7 +9471,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Yoga --  All Levels All Welcome",
@@ -9502,7 +9488,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "KRAZY HEAVY BAG WORKOUT",
@@ -9515,7 +9501,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716806,
       "lon": 4.9090084
     },
@@ -9534,7 +9520,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.34557,
       "lon": 4.8264646
     },
@@ -9554,7 +9540,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716913,
       "lon": 4.8892221
     },
@@ -9570,7 +9556,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -9586,7 +9572,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3612779,
       "lon": 4.8967933
     },
@@ -9603,7 +9589,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "🎶Verzet Per Couplet: Strijdliederenkoor / Protest Song Choir 🎶",
@@ -9620,7 +9606,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "🎬 Dag van de Korte Film: Nederlands programma + Q&A",
@@ -9637,7 +9623,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Jazz | Timothy Banchet",
@@ -9651,7 +9637,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "KABRA | Acupuncture & Cupping",
@@ -9668,7 +9654,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Er is weer Good Yoga!",
@@ -9681,7 +9667,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716806,
       "lon": 4.9090084
     },
@@ -9702,7 +9688,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3601403,
       "lon": 4.8656923
     },
@@ -9722,7 +9708,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Multilingual Anarchist Distro",
@@ -9744,7 +9730,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Christmas Dinner Show with Oscar Ployart trio",
@@ -9757,7 +9743,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -9772,7 +9758,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Ola Rud",
@@ -9785,7 +9771,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3357741,
       "lon": 4.8561652
     },
@@ -9806,7 +9792,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "AAAH!!! Anarchist Action Assistance Hour",
@@ -9821,7 +9807,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716913,
       "lon": 4.8892221
     },
@@ -9839,7 +9825,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3834476,
       "lon": 4.8723709
     },
@@ -9861,7 +9847,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "holiday-on-ice",
@@ -9880,7 +9866,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Good Morning Yoga - All Levels All Welcome",
@@ -9897,7 +9883,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Yoga -- Level 2 & 3 (for Iyengar Yoga practitioners)",
@@ -9914,7 +9900,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Infocafe Bollox",
@@ -9932,7 +9918,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "OPEN SESSION: disobedient art school",
@@ -9951,7 +9937,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "\"A Very Dooge Christmas\" CHRISTMAS DINNER SHOW with quartet",
@@ -9966,7 +9952,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Christmas Dinner Show with Laura Dooge: A Very Dooge Christmas",
@@ -9979,7 +9965,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -10002,7 +9988,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "MKZ Eetcafé",
@@ -10021,7 +10007,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Friday Pirate Kitchen and Punk Night",
@@ -10038,12 +10024,12 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716913,
       "lon": 4.8892221
     },
     {
-      "title": "Mezrab Friday Night Storytelling",
+      "title": "Mezrab Friday Night Storytelling & Gift Exchange",
       "url": "https://mezrab.nl/events/mezrab-friday-night-storytelling-2-2026-12-25/",
       "venue": "Mezrab",
       "startDate": "2026-12-25T20:00:00",
@@ -10054,7 +10040,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -10072,7 +10058,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3639551,
       "lon": 4.9384292
     },
@@ -10091,7 +10077,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Biodynamic Craniosacral practice sessions",
@@ -10106,7 +10092,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Kerstconcert 26 dec   Lidy Blijdorp en Simon Adda Reys",
@@ -10119,7 +10105,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3842727,
       "lon": 4.8887335
     },
@@ -10139,7 +10125,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.4019931,
       "lon": 4.9323589
     },
@@ -10160,7 +10146,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Give away shop",
@@ -10178,7 +10164,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Het Roode Kerstdiner met live muziek van The Jazz Cat Duo",
@@ -10194,7 +10180,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Christmas Dinner Show: Koen Verlaan sings Frank Sinatra",
@@ -10207,7 +10193,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -10222,7 +10208,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Anton Jämtander",
@@ -10235,7 +10221,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3357741,
       "lon": 4.8561652
     },
@@ -10256,7 +10242,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "sourceId": "chopin-champagne",
@@ -10274,7 +10260,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "QNOCCII training - queer & women autonomous (kick)boxing",
@@ -10292,7 +10278,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.354338,
       "lon": 4.8553367
     },
@@ -10309,7 +10295,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "KNOCCII sportivo: Anti-authoritarian martial arts and self defence",
@@ -10327,7 +10313,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.354338,
       "lon": 4.8553367
     },
@@ -10346,7 +10332,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -10363,7 +10349,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Vlaggen voor Palestina - Oost",
@@ -10381,7 +10367,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Bunker Chess Club",
@@ -10399,7 +10385,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "L’Orchestre Jean LeJeune",
@@ -10415,7 +10401,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3671973,
       "lon": 4.8828153
     },
@@ -10430,7 +10416,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -10451,7 +10437,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Jazz op zondag feat. Una Bergin",
@@ -10465,7 +10451,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3702265,
       "lon": 4.8984411
     },
@@ -10480,7 +10466,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3740065,
       "lon": 4.9363092
     },
@@ -10497,7 +10483,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3772351,
       "lon": 4.9400694
     },
@@ -10512,7 +10498,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716806,
       "lon": 4.9090084
     },
@@ -10531,7 +10517,7 @@
       "categories": [
         "film-media"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Evelyn Dupuy",
@@ -10548,7 +10534,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -10567,7 +10553,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Amsterdam Street Medics",
@@ -10581,7 +10567,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716913,
       "lon": 4.8892221
     },
@@ -10596,7 +10582,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716806,
       "lon": 4.9090084
     },
@@ -10615,7 +10601,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Benefit voku for squatters legal costs",
@@ -10632,7 +10618,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "BPW Woonspreekuur",
@@ -10650,7 +10636,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3769262,
       "lon": 4.894338
     },
@@ -10673,7 +10659,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716913,
       "lon": 4.8892221
     },
@@ -10692,7 +10678,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Mezrab Comedy Open Mic",
@@ -10706,7 +10692,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -10725,7 +10711,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -10744,7 +10730,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Yoga -- Special Class (chronic issues, injuries, etc.)",
@@ -10761,7 +10747,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Vegan Voku and Free Market",
@@ -10781,7 +10767,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Molli's Mixed Media Mashup - Ocean Nights",
@@ -10795,7 +10781,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Kraakspreekuur Oost",
@@ -10814,7 +10800,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Welcome to the Playground",
@@ -10828,7 +10814,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -10847,7 +10833,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -10866,7 +10852,7 @@
         "jazz",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3531732,
       "lon": 4.9318944
     },
@@ -10886,7 +10872,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Vlaggen voor Palestina - West",
@@ -10904,7 +10890,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Early Wednesday @ MKZ",
@@ -10923,7 +10909,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Yoga --  All Levels All Welcome",
@@ -10940,7 +10926,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "KRAZY HEAVY BAG WORKOUT",
@@ -10953,7 +10939,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716806,
       "lon": 4.9090084
     },
@@ -10972,7 +10958,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.34557,
       "lon": 4.8264646
     },
@@ -10988,7 +10974,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -11005,7 +10991,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -11021,7 +11007,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "KABRA | Acupuncture & Cupping",
@@ -11038,7 +11024,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Er is weer Good Yoga!",
@@ -11051,7 +11037,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716806,
       "lon": 4.9090084
     },
@@ -11071,7 +11057,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "New Year's special: live jazz dinner & drinks + DJ's",
@@ -11085,7 +11071,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3691458,
       "lon": 4.8950558
     },
@@ -11102,7 +11088,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3772351,
       "lon": 4.9400694
     },
@@ -11117,7 +11103,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3357741,
       "lon": 4.8561652
     },
@@ -11138,7 +11124,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "NEW YEAR'S EVE PARTY ★ TROPICAL MEZQUERADE",
@@ -11152,7 +11138,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -11174,7 +11160,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Jazz Jam Session",
@@ -11190,7 +11176,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3834476,
       "lon": 4.8723709
     },
@@ -11212,7 +11198,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "DJ Inno New Year's Eve Disco",
@@ -11227,7 +11213,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3834476,
       "lon": 4.8723709
     },
@@ -11246,7 +11232,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Yoga -- Level 2 & 3 (for Iyengar Yoga practitioners)",
@@ -11263,7 +11249,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Infocafe Bollox",
@@ -11281,7 +11267,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Walk-in Paperwork Help",
@@ -11299,7 +11285,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "MKZ Eetcafé",
@@ -11318,7 +11304,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Friday Pirate Kitchen and Punk Night",
@@ -11335,7 +11321,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716913,
       "lon": 4.8892221
     },
@@ -11351,7 +11337,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Mezrab Friday Night Storytelling",
@@ -11365,7 +11351,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -11383,7 +11369,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3639551,
       "lon": 4.9384292
     },
@@ -11403,7 +11389,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3601403,
       "lon": 4.8656923
     },
@@ -11423,7 +11409,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.4019931,
       "lon": 4.9323589
     },
@@ -11443,7 +11429,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Explorer Day w/ Dinner & Party",
@@ -11458,7 +11444,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3772351,
       "lon": 4.9400694
     },
@@ -11473,7 +11459,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3357741,
       "lon": 4.8561652
     },
@@ -11494,7 +11480,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "EHBO ft. Han Bennink, Benjamin Herman, Ernst Glerum & Oscar Jan Hoogland",
@@ -11509,7 +11495,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -11527,7 +11513,7 @@
         "live-music",
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3772351,
       "lon": 4.9400694
     },
@@ -11547,7 +11533,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Bunker Chess Club",
@@ -11565,7 +11551,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "L’Orchestre Jean LeJeune",
@@ -11581,7 +11567,7 @@
         "live-music",
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716857,
       "lon": 4.8832208
     },
@@ -11597,7 +11583,7 @@
         "live-music",
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3702265,
       "lon": 4.8984411
     },
@@ -11612,7 +11598,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716806,
       "lon": 4.9090084
     },
@@ -11631,7 +11617,7 @@
         "jazz",
         "classical"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -11646,7 +11632,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3716806,
       "lon": 4.9090084
     },
@@ -11665,7 +11651,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "BPW Woonspreekuur",
@@ -11683,7 +11669,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3769262,
       "lon": 4.894338
     },
@@ -11702,7 +11688,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Yoga -- Special Class (chronic issues, injuries, etc.)",
@@ -11719,7 +11705,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Vegan Voku and Free Market",
@@ -11739,7 +11725,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Molli's Mixed Media Mashup - Open Craft Space",
@@ -11753,7 +11739,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Kraakspreekuur Oost",
@@ -11772,7 +11758,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Mythos. Ancient tales from all around the world.",
@@ -11786,7 +11772,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -11803,7 +11789,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3661289,
       "lon": 4.9001341
     },
@@ -11820,7 +11806,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3779694,
       "lon": 4.9128862
     },
@@ -11840,7 +11826,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Vlaggen voor Palestina - West",
@@ -11858,7 +11844,7 @@
       "categories": [
         "demonstration"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Early Wednesday @ MKZ",
@@ -11877,7 +11863,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Yoga --  All Levels All Welcome",
@@ -11894,7 +11880,41 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
+    },
+    {
+      "title": "KRAZY HEAVY BAG WORKOUT",
+      "url": "https://radar.squat.net/en/node/598507",
+      "address": "Rapenburg 51, Amsterdam",
+      "startDate": "2027-01-06T18:30:00+01:00",
+      "id": "radar-squat-5d4d6265cce6e1fb",
+      "source": "radar-squat",
+      "sourceName": "Radar (squat.net)",
+      "categories": [
+        "other"
+      ],
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
+      "lat": 52.3716806,
+      "lon": 4.9090084
+    },
+    {
+      "title": "Hackerspace Social Evening",
+      "url": "https://radar.squat.net/en/event/amsterdam/technologia-incognita/2027-01-06/hackerspace-social-evening",
+      "venue": "Technologia Incognita",
+      "address": "Louwesweg, Amsterdam",
+      "startDate": "2027-01-06T19:30:00+01:00",
+      "tags": [
+        "work space/diy"
+      ],
+      "id": "radar-squat-03df69f22046c84a",
+      "source": "radar-squat",
+      "sourceName": "Radar (squat.net)",
+      "categories": [
+        "other"
+      ],
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
+      "lat": 52.34557,
+      "lon": 4.8264646
     },
     {
       "title": "Open Stage Storytelling Night",
@@ -11908,9 +11928,59 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
+    },
+    {
+      "title": "🎶Verzet Per Couplet: Strijdliederenkoor / Protest Song Choir 🎶",
+      "url": "https://radar.squat.net/en/event/amsterdam/nieuwland/2027-01-06/verzet-couplet-strijdliederenkoor-protest-song-choir",
+      "venue": "NieuwLand",
+      "address": "Pieter Nieuwlandstraat 93, Amsterdam",
+      "startDate": "2027-01-06T20:00:00+01:00",
+      "tags": [
+        "music/concert"
+      ],
+      "id": "radar-squat-a3b254136f5b1a9b",
+      "source": "radar-squat",
+      "sourceName": "Radar (squat.net)",
+      "categories": [
+        "demonstration"
+      ],
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
+    },
+    {
+      "title": "Er is weer Good Yoga!",
+      "url": "https://radar.squat.net/en/node/585687",
+      "address": "Rapenburg 51, Amsterdam",
+      "startDate": "2027-01-07T12:00:00+01:00",
+      "id": "radar-squat-b595909018762e23",
+      "source": "radar-squat",
+      "sourceName": "Radar (squat.net)",
+      "categories": [
+        "other"
+      ],
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
+      "lat": 52.3716806,
+      "lon": 4.9090084
+    },
+    {
+      "title": "Infocafe Bollox",
+      "url": "https://radar.squat.net/en/event/amsterdam/bollox/2027-01-07/infocafe-bollox",
+      "venue": "Infokafee Bollox",
+      "address": "Eerste Schinkelstraat 14-16, Amsterdam",
+      "startDate": "2027-01-07T14:00:00+01:00",
+      "tags": [
+        "bar/cafe",
+        "book shop/info shop/library"
+      ],
+      "id": "radar-squat-8af05084631bcaa2",
+      "source": "radar-squat",
+      "sourceName": "Radar (squat.net)",
+      "categories": [
+        "other"
+      ],
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "JONG JOC at Contra",
@@ -11923,27 +11993,9 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3691458,
       "lon": 4.8950558
-    },
-    {
-      "title": "Jazz Jam Session",
-      "url": "https://www.cafedepianist.nl/agenda-live-muziek/",
-      "startDate": "2027-01-07T20:30:00.000+01:00",
-      "venue": "Café de Pianist",
-      "price": "free",
-      "isFree": false,
-      "id": "jazzin-d64d1d0fcb98c67e",
-      "source": "jazzin",
-      "sourceName": "Jazzin' Amsterdam",
-      "categories": [
-        "live-music",
-        "jazz"
-      ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
-      "lat": 52.3834476,
-      "lon": 4.8723709
     },
     {
       "title": "Mezrab Friday Night Storytelling",
@@ -11957,7 +12009,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -11974,7 +12026,7 @@
       "categories": [
         "sex-positive"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "The Original Mezrab Comedy Night",
@@ -11988,7 +12040,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12004,7 +12056,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12023,7 +12075,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Off the Page",
@@ -12037,7 +12089,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12054,7 +12106,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Open Stage Storytelling Night",
@@ -12068,7 +12120,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12085,7 +12137,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Mezrab at Verkadefabriek: Resistance",
@@ -12099,7 +12151,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12115,7 +12167,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12131,7 +12183,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12147,7 +12199,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12166,7 +12218,7 @@
       "categories": [
         "free-entry"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Samizdat: Stories from the Underground",
@@ -12180,7 +12232,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12197,7 +12249,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Open Stage Storytelling Night",
@@ -12211,7 +12263,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12227,7 +12279,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12243,7 +12295,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12259,7 +12311,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12275,7 +12327,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12291,7 +12343,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12307,7 +12359,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12324,7 +12376,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "Open Stage Storytelling Night",
@@ -12338,7 +12390,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12354,7 +12406,7 @@
       "categories": [
         "jazz"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12370,7 +12422,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12389,7 +12441,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "The Original Mezrab Comedy Night",
@@ -12403,7 +12455,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12419,7 +12471,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12435,7 +12487,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12451,7 +12503,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12467,7 +12519,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12483,7 +12535,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12499,7 +12551,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12515,7 +12567,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12531,7 +12583,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12547,7 +12599,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12563,7 +12615,7 @@
       "categories": [
         "live-music"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12579,7 +12631,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12595,7 +12647,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12612,7 +12664,7 @@
       "categories": [
         "sex-positive"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     },
     {
       "title": "The Original Mezrab Comedy Night",
@@ -12626,7 +12678,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12642,7 +12694,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12658,7 +12710,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12674,7 +12726,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12690,7 +12742,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12706,7 +12758,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12722,7 +12774,7 @@
       "categories": [
         "other"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z",
+      "scrapedAt": "2026-12-04T20:33:52.834Z",
       "lat": 52.3760018,
       "lon": 4.9275854
     },
@@ -12743,7 +12795,7 @@
       "categories": [
         "park-square"
       ],
-      "scrapedAt": "2026-12-04T07:39:08.703Z"
+      "scrapedAt": "2026-12-04T20:33:52.834Z"
     }
   ]
 }
