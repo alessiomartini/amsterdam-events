@@ -1,40 +1,26 @@
 :root {
   color-scheme: light dark;
-  --bg: #faf9f7;
-  --surface: #ffffff;
-  --text: #1a1a1a;
-  --text-muted: #656565;
-  --border: #e4e1db;
-  --accent: #c1440e;
-  --accent-soft: #fbe9e1;
-  --chip-bg: #f0efe9;
-  --chip-active-bg: #1a1a1a;
-  --chip-active-text: #ffffff;
-  --free-bg: #e3f3e6;
-  --free-text: #1f7a3d;
-  --price-bg: #f0efe9;
-  --price-text: #4a4740;
+  --bg: light-dark(#faf9f7, #16151a);
+  --surface: light-dark(#ffffff, #201f26);
+  --text: light-dark(#1a1a1a, #f2f0eb);
+  --text-muted: light-dark(#656565, #a3a09c);
+  --border: light-dark(#e4e1db, #34323a);
+  --accent: light-dark(#c1440e, #ff9466);
+  --accent-soft: light-dark(#fbe9e1, #3a2620);
+  --chip-bg: light-dark(#f0efe9, #2a2932);
+  --chip-active-bg: light-dark(#1a1a1a, #f2f0eb);
+  --chip-active-text: light-dark(#ffffff, #16151a);
+  --free-bg: light-dark(#e3f3e6, #1c3324);
+  --free-text: light-dark(#1f7a3d, #7ad999);
+  --price-bg: light-dark(#f0efe9, #2a2932);
+  --price-text: light-dark(#4a4740, #cbc8c2);
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #16151a;
-    --surface: #201f26;
-    --text: #f2f0eb;
-    --text-muted: #a3a09c;
-    --border: #34323a;
-    --accent: #ff9466;
-    --accent-soft: #3a2620;
-    --chip-bg: #2a2932;
-    --chip-active-bg: #f2f0eb;
-    --chip-active-text: #16151a;
-    --free-bg: #1c3324;
-    --free-text: #7ad999;
-    --price-bg: #2a2932;
-    --price-text: #cbc8c2;
-  }
-}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+[hidden] { display: none !important; }
 
 * {
   box-sizing: border-box;
@@ -49,6 +35,7 @@ body {
 }
 
 .site-header {
+  position: relative;
   max-width: 900px;
   margin: 0 auto;
   padding: 2.5rem 1.25rem 1rem;
@@ -185,7 +172,11 @@ main {
   font-size: 0.82rem;
   cursor: pointer;
   padding: 0;
-  text-decoration: underline;
+  font-weight: 700;
+}
+
+.text-btn:hover {
+  color: var(--text);
 }
 
 .count {
@@ -247,10 +238,13 @@ main {
   margin: 0;
 }
 
+/* Some sources give a whole sentence as date: let it wrap, or it widens the page on phones. */
 .card-time {
+  flex: none;
+  max-width: 45%;
+  text-align: right;
   font-size: 0.82rem;
   color: var(--text-muted);
-  white-space: nowrap;
 }
 
 .card-meta-row {
@@ -433,3 +427,9 @@ main {
   color: var(--text-muted);
   font-size: 0.78rem;
 }
+
+/* Theme toggle (theme.js, copied from site-notes/widget) */
+.theme-btn { font: inherit; font-size: 1rem; line-height: 1; padding: .4rem .55rem; border: 1px solid var(--border); border-radius: 8px; background: transparent; color: inherit; cursor: pointer; }
+.theme-btn:hover { border-color: var(--accent); }
+.theme-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.site-header .theme-btn { position: absolute; top: 2.5rem; right: 1.25rem; }
