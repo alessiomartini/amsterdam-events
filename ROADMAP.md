@@ -124,6 +124,7 @@ transcribed/refreshed rather than auto-scraped and will silently go stale
 until someone refreshes them by hand.
 
 ## Log
+- 2026-12-24: the list starts from today; exhibitions already open are grouped under "On now" with their end date (they were under a week marked "past"); Day filter hidden in List view; no more sideways scroll on phones; light/dark button (`theme.js` from site-notes, follows the system at first); note widget 2.1: only the Feedback button stays on the page, the links to the personal site are inside its panel
 - 2026-11-21: 🤖 Docs cleanup: README split (per-scraper details moved to `docs/scrapers.md`), stale Windows-build note removed from CLAUDE.md, ROADMAP translated to English and its Windows items reconciled.
 - 2026-11-06: added the Feedback button (`web/notes-widget.js`, POST to the site-notes Worker with a local queue): the single-Worker route was chosen; site-notes must be deployed. Note widget v2 canonical (site-notes/widget) replaces the old feedback. Note widget aligned to the final version (key#field migration, dedupe), ?v=3.
 - 2026-10-31: 🤖 re-examined `npm run build` on Windows: no other cause besides `URL.pathname` (already fixed), build ok also with simulated CRLF files on Linux

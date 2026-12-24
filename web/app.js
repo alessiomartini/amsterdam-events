@@ -111,7 +111,7 @@ async function init() {
 // Events with no real date (only free text, or nothing at all) don't belong
 // to any calendar week — they get their own flat group instead of a
 // week heading with a single, redundantly-named day underneath it.
-const UNDATED_WEEK_LABELS = new Set(["Ongoing / Recurring", "Date TBC"]);
+const UNDATED_WEEK_LABELS = new Set(["On now", "Ongoing / Recurring", "Date TBC"]);
 
 function render() {
   const filtered = state.events.filter(matchesFilters);
@@ -135,7 +135,11 @@ function renderListView(filtered) {
   emptyEl.hidden = filtered.length > 0;
   if (filtered.length === 0) return;
 
-  const weeks = groupByWeek(filtered);
+  // Exhibitions and festivals that opened before today would otherwise lead the
+  // page under a week long gone: today comes first, then what is still open.
+  const weeks = [...groupByWeek(filtered.filter((event) => !isOngoing(event)))];
+  const ongoing = filtered.filter(isOngoing).sort((a, b) => a.endDate.localeCompare(b.endDate));
+  if (ongoing.length) weeks.splice(weeks[0]?.[0] === "This week" ? 1 : 0, 0, ["On now", ongoing]);
   for (const [weekLbl, weekEvents] of weeks) {
     const weekSection = document.createElement("section");
     weekSection.className = "week-group";
@@ -327,9 +331,20 @@ function isPastEvent(event) {
 
   const today = new Date();
   today.setHours(0, 0, 0, 0);
+  // Last night's party that ended after midnight is over, even if its end day is today.
+  const start = new Date(event.startDate);
+  if (start < today && date - start < 86400000) return date < new Date();
   const eventDay = new Date(date);
   eventDay.setHours(0, 0, 0, 0);
   return eventDay < today;
+}
+
+/** Started before today and not over yet (past events are already filtered out). */
+function isOngoing(event) {
+  if (!event.startDate || !event.endDate) return false;
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+  return new Date(event.startDate) < today && new Date(event.endDate) >= today;
 }
 
 function groupByWeek(events) {
@@ -481,8 +496,9 @@ function renderCard(event) {
     const time = document.createElement("span");
     time.className = "card-time";
     const date = event.startDate ? new Date(event.startDate) : null;
-    time.textContent =
-      date && !Number.isNaN(date.getTime())
+    time.textContent = isOngoing(event)
+      ? `until ${dayMonth(new Date(event.endDate))}`
+      : date && !Number.isNaN(date.getTime())
         ? date.toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" })
         : event.dateText ?? "";
     top.appendChild(time);
